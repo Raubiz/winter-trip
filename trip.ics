@@ -181,8 +181,8 @@ DTSTAMP:20261227T000000Z
 DTSTART:20261230T060000Z
 DTEND:20261230T061500Z
 SUMMARY:료칸 체크인 · 온천
-DESCRIPTION:가족탕이 있으면 이때 예약.\nhttps://www.google.com
- /maps/dir/?api=1&destination=%E4%B8%8B%E5%91%82%E9%A7%85
+DESCRIPTION:방에 짐을 풀고 온천부터.\nhttps://www.google.com/ma
+ ps/dir/?api=1&destination=%E4%B8%8B%E5%91%82%E9%A7%85
 LOCATION:下呂駅
 END:VEVENT
 BEGIN:VEVENT
