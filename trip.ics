@@ -255,8 +255,8 @@ DTEND:20261230T061500Z
 SUMMARY:숙소로 출발
 DESCRIPTION:1시간–1시간 20분.\nhttps://www.google.com/maps/dir/?ap
  i=1&destination=%E5%B2%90%E9%98%9C%E7%9C%8C%E4%B8%AD%E6%B4%A5%E5%B7%9D%E
- 5%B8%82%E5%8A%A0%E5%AD%90%E6%AF%8D5597
-LOCATION:岐阜県中津川市加子母5597
+ 5%B8%82%E5%8A%A0%E5%AD%90%E6%AF%8D5596
+LOCATION:岐阜県中津川市加子母5596
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -269,10 +269,11 @@ DTSTAMP:20261227T000000Z
 DTSTART:20261230T072000Z
 DTEND:20261230T073500Z
 SUMMARY:숙소 도착
-DESCRIPTION:독채라 아이들이 편하게 쉴 수 있음.\nhttps://www
- .google.com/maps/dir/?api=1&destination=%E5%B2%90%E9%98%9C%E7%9C%8C%E4%B
- 8%AD%E6%B4%A5%E5%B7%9D%E5%B8%82%E5%8A%A0%E5%AD%90%E6%AF%8D5597
-LOCATION:岐阜県中津川市加子母5597
+DESCRIPTION:입구가 비탈길. 차가 낮으면 올라가지 말고 아
+ 래 공터에 주차. 직원이 시설을 안내해 줌.\nhttps://www.go
+ ogle.com/maps/dir/?api=1&destination=%E5%B2%90%E9%98%9C%E7%9C%8C%E4%B8%A
+ D%E6%B4%A5%E5%B7%9D%E5%B8%82%E5%8A%A0%E5%AD%90%E6%AF%8D5596
+LOCATION:岐阜県中津川市加子母5596
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-1730@winter-trip
