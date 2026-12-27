@@ -304,6 +304,13 @@ details.fold>summary:after{content:"＋";color:var(--muted)}details.fold[open]>s
 .nav1{box-shadow:none}.nav1 summary{padding:13px 16px;font-size:17px;font-weight:700;min-height:50px}.nav1 small{color:var(--red);font-size:13.5px;margin-right:10px}
 .nb{padding:0 16px 16px;font-size:16px}.nj{font-size:23px;font-weight:700;line-height:1.35;user-select:all}.na{font-size:18px;line-height:1.5;margin:2px 0 6px;user-select:all}.nb b{font-size:20px;user-select:all}
 .inst{padding:16px 18px}.inst ol{margin:6px 0 0;padding-left:22px;font-size:16px}.inst li{margin:5px 0}
+.mapnote{margin:-4px 0 10px;font-size:14.5px;color:var(--ink2)}
+.mapc{padding:14px;box-shadow:none;margin-top:10px}.mapc .mt{display:block;font-size:17px;margin-bottom:10px}
+.mapc ol{list-style:none;margin:10px 0 0;padding:0}.mapc li{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:7px 0;align-items:start;font-size:16px;line-height:1.45}
+.mapc li i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;font-size:14px;display:grid;place-items:center}.mapc li i.h{background:var(--ink)}
+.mapc small{font-size:13.5px;color:var(--muted)}.mapc li span{display:block;font-size:15px;color:var(--ink2)}
+.mapc p{margin:10px 0 0;font-size:15px;line-height:1.55;background:var(--gold-soft);border-radius:10px;padding:10px 12px}
+.sr{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.45}.sr>b{color:var(--red);font-size:15px}.sr small{display:block}
 </style>
 </head>
 <body>
@@ -725,6 +732,7 @@ const P = { /* 식당·장보기 */
  bf1:{n:"차 안에서 간단히",jp:"おにぎり・パン",st:"",h:"",w:"전날 산 주먹밥, 빵, 바나나, 우유. 일찍 나가는 날이라 숙소에서 다 먹이려 하지 않기."},
  bf2:{n:"숙소에서 천천히",jp:"朝ごはん",st:"",h:"",w:"전날 산 빵, 달걀, 과일."},
  saka:{n:"사카구치야",jp:"御食事処 坂口屋",st:"ok",h:"11:00–14:30 · 연말 휴무 공지는 1/1뿐",w:"히다규 덮밥·소바·라멘. 옛거리 안, 60석, 아이 의자 있음. 11시 개점이라 도착하면 바로 줄 서기.",m:"御食事処 坂口屋 高山市上三之町90",tel:"0577-32-0244",u:"https://r.gnavi.co.jp/n143700/"},
+ kotte:{n:"콧테우시 (히다규 초밥)",jp:"飛騨こって牛",st:"call",h:"평소 10:00–17:00 · 12/30은 전화 확인",w:"옛거리 간식. 안에 앉을 자리도 있음. 새우 과자가 접시라 그릇까지 먹습니다. 2점 800엔부터. 고기를 살짝만 익히니 아이들은 옆에서 당고로.",m:"飛騨こって牛 高山市上三之町82",tel:"0577-35-7333",u:"https://takayama-kotteushi.jp/"},
  maru:{n:"마루아키 다카야마점",jp:"丸明 飛騨高山店",st:"call",h:"1/1만 휴무 안내 · 11:00–15:00",w:"정육점 직영 히다규. 역 쪽.",m:"丸明 飛騨高山店 高山市天満町6-8",tel:"0577-35-5858"},
  mamaison:{n:"마 메종 (함박스테이크)",jp:"ハンバーグ＆グリル マ・メゾン キッチン",st:"ok",h:"12/31 11:00–18:00 (주문 17:00)",w:"라시크 식당가. 아이들 무난.",m:"ラシック 名古屋 栄",u:"https://www.lachic.jp/content/dam/lachic2/nagoya/pdf/26-27_lachic_eigyoujikan.pdf"},
  saika:{n:"한식 사이카보",jp:"妻家房 ラシック",st:"ok",h:"12/31 11:00–18:00 (주문 17:00)",w:"같은 건물 한식. 밥이 그리울 때.",m:"ラシック 名古屋 栄",u:"https://www.lachic.jp/content/dam/lachic2/nagoya/pdf/26-27_lachic_eigyoujikan.pdf"},
@@ -732,7 +740,7 @@ const P = { /* 식당·장보기 */
  yama11:{n:"야마모토야 본점 후시미",jp:"山本屋本店 広小路伏見店",st:"ok",h:"1/1 11:00–21:00 (주문 20:30)",w:"전날 못 갔다면 여기로. 예약 불가.",m:"山本屋本店 広小路伏見店",tel:"052-222-0253",u:"https://yamamotoyahonten.co.jp/notice/600.html"},
  centr:{n:"야바톤 사카에 센트라이즈점",jp:"矢場とん 栄セントライズ店",st:"ok",h:"12/31 11:00–22:00 (주문 21:30)",w:"미소카츠. 밤늦게까지 하는 보험.",m:"矢場とん 栄セントライズ店",tel:"052-262-8810",u:"https://www.yabaton.com/news/1414"},
  hotel:{n:"호텔 조식",jp:"ホテルJALシティ名古屋 錦",st:"",h:"",w:"예약에 조식이 포함됐는지 체크인 때 확인."},
- kishimen:{n:"미야키시멘 신궁점",jp:"宮きしめん 神宮店",st:"call",h:"보통 09:00–16:30 · 연중무휴",w:"아쓰타 신궁 경내. 납작한 우동, 아이들 먹기 좋음.",m:"宮きしめん 神宮店 熱田神宮"},
+ kishimen:{n:"미야키시멘 신궁점",jp:"宮きしめん 神宮店",st:"call",h:"구글 지도에는 1/1 08:30–18:00",w:"아쓰타 신궁 경내. 납작한 우동, 아이들 먹기 좋음.",m:"宮きしめん 神宮店 熱田神宮"},
  aqua:{n:"수족관 안 푸드테라스",jp:"名古屋港水族館",st:"call",h:"관내 식당 새해 시간은 현장 확인",w:"신궁 줄이 길면 수족관으로 가서 먹기.",m:"名古屋港水族館"},
  kanko:{n:"야바톤 나고야관광호텔점",jp:"矢場とん 名古屋観光ホテル店",st:"ok",h:"1/1 11:00–22:00 (주문 21:30)",w:"야바톤 시내 큰 매장은 1/1 거의 쉬는데 여기는 정상 영업. 숙소에서 걸어갈 거리, 100석, 예약 가능.",m:"矢場とん 名古屋観光ホテル店",tel:"052-228-8870",r:"https://www.hotpepper.jp/strJ004678792/",u:"https://www.yabaton.com/news/1414"},
  bincho:{n:"히쓰마부시 빈초 라시크점",jp:"ひつまぶし名古屋備長 ラシック店",st:"ok",h:"1/2 11:00–20:00 (주문 19:00)",w:"나고야 장어덮밥. 점심때는 줄이 있을 수 있음.",m:"ひつまぶし名古屋備長 ラシック店",u:"https://www.lachic.jp/content/dam/lachic2/nagoya/pdf/26-27_lachic_eigyoujikan.pdf"},
@@ -771,10 +779,10 @@ const DAYS = [
     {t:"07:00",h:"시라카와고로 출발",p:"55분쯤. 아침은 차 안에서.",drive:1,m:M_SHIRA},
     {t:"08:00",h:"시라카와고 첫 입차",p:"08시 개장, 2,000엔. 조용한 마을부터 한 바퀴.",st:"ok",m:M_SHIRA},
     {t:"08:50",h:"전망대 셔틀 줄 서기",p:"와다가(和田家) 옆. 편도 300엔, 현금. 일반 차는 못 올라감.",st:"ok",key:1,m:"和田家 白川村"},
-    {t:"09:00",h:"전망대",p:"첫 셔틀. 10분 걸림. 내려오는 차는 09:30, 09:50.",st:"ok",m:"荻町城跡展望台"},
+    {t:"09:00",h:"전망대",p:"첫 셔틀. 10분 걸림. 내려오는 차는 09:30, 09:50. 눈길이니 걸어 내려오지 않기.",st:"ok",m:"荻町城跡展望台"},
     {t:"10:00",h:"다카야마로 출발",p:"1시간 5–10분.",drive:1,m:"高山市営神明駐車場"},
     {t:"11:20",h:"점심 · 사카구치야",p:"줄이 길면 마루아키로.",st:"ok",m:P.saka.m},
-    {t:"12:20",h:"다카야마 옛거리",p:"고양이 만주 하나씩. 1시간 반, 여유 있게.",m:"三町伝統的建造物群保存地区 高山市"},
+    {t:"12:20",h:"다카야마 옛거리",p:"고양이 만주나 미타라시 당고(간장 맛 떡꼬치) 하나씩. 빨간 다리에서 가족사진. 1시간 반.",m:"三町伝統的建造物群保存地区 高山市"},
     {t:"14:00",h:"마트로 출발",p:"55분쯤.",drive:1,m:P.hagi.m},
     {t:"15:00",h:"장보기 · 바로 하기와라점",p:"40분. 오늘 저녁과 내일 아침거리.",st:"ok",key:1,m:P.hagi.m},
     {t:"15:40",h:"숙소로 출발",p:"40분쯤.",drive:1,m:"岐阜県中津川市加子母5596"},
@@ -791,7 +799,7 @@ const DAYS = [
     {t:"16:20",h:"숙소 도착",p:"입구가 비탈길. 차가 낮으면 아래 공터에 주차.",m:"岐阜県中津川市加子母5596"}]}},
   cut:"<b>전날 밤에 정하고, 아침 6시 반에 도로를 다시 봅니다.</b> 폭설·통제이거나 아이가 힘들면 B.<br>08시에 줄이 있어도 기다리되, <b>08:40까지 주차장에 못 들어가면 B</b>로 바꿔 다카야마로 갑니다.<br>셔틀이 쉬면 마을만 보고 일찍 나옵니다.",
   links:[["시라카와고 실시간 혼잡·셔틀","https://shirakawa-going.jp/"],["기후현 도로 상황","https://douro.pref.gifu.lg.jp/"]],
-  meals:[["아침",["bf1"]],["점심",["saka","maru"]],["장보기",["hagi","pia","sanoya"]],["저녁",["din2"]]],
+  meals:[["아침",["bf1"]],["점심",["saka","maru"]],["간식",["kotte"]],["장보기",["hagi","pia","sanoya"]],["저녁",["din2"]]],
   kids:"두 손으로 갓쇼지붕 만들기. 마음에 드는 고양이 만주 얼굴 고르기.",
   story:["시라카와고의 가파른 지붕은 두 손을 모은 모양이라 갓쇼즈쿠리라고 합니다. 눈이 많은 곳에서 집을 지키는 지혜이고, 넓은 다락에서는 누에를 키웠습니다. 1995년 세계유산이 됐고 지금도 사람이 사는 마을이라 조용히 걷습니다.","다카야마는 성 아래에 상인들이 모여 자란 도시입니다. 나무 격자창과 처마 밑 물길이 그대로 남아 있습니다. 산길을 더 내려가면 히노키를 기르는 가시모에 닿습니다."]},
  {id:"12.31",iso:"2026-12-31",dow:"목",img:"day3",title:"나고야 쇼핑과 렌터카 반납",route:["가시모","사카에","렌터카 반납","호텔"],stay:"나고야 · JAL 시티 니시키",
@@ -801,8 +809,8 @@ const DAYS = [
     {t:"11:30",h:"나고야 도착",p:"11–12시 사이. 사카에 주차장에 세우기.",m:"ラシック 名古屋 栄"},
     {t:"12:00",h:"점심 · 라시크 식당가",p:"12/31은 18시까지, 주문은 대개 17시까지.",st:"ok",m:"ラシック 名古屋 栄"},
     {t:"13:00",h:"사카에 쇼핑",p:"라시크·미쓰코시·마쓰자카야 모두 18시 폐점. PARCO는 휴관.",st:"ok",m:"ラシック 名古屋 栄"},
-    {t:"14:00",h:"기름 가득 채우기",p:"영수증 챙기기. 레귤러 만탄 = レギュラー満タン",key:1,m:"ガソリンスタンド 名古屋市中区錦"},
-    {t:"14:30",h:"렌터카 반납",p:"토요타 니시키점, 12/31은 18시까지.",st:"ok",m:"トヨタレンタカー 名古屋錦店"},
+    {t:"14:00",h:"기름 가득 채우기",p:"먼저 호텔에 들러 짐과 아이들을 내려 주기. 반납점에서 호텔까지 걸으면 15분이 넘음. 영수증 챙기기. 레귤러 만탄 = レギュラー満タン",key:1,m:"ガソリンスタンド 名古屋市中区錦"},
+    {t:"14:30",h:"렌터카 반납",p:"토요타 니시키점, 12/31은 18시까지라 늦어도 괜찮음. 운전한 사람만 가기.",st:"ok",m:"トヨタレンタカー 名古屋錦店"},
     {t:"15:00",h:"호텔 체크인 · 휴식",p:"낮잠 자고 저녁.",st:"book",m:M_JAL},
     {t:"18:00",h:"저녁 · 야마모토야",p:"20시에 닫음.",st:"ok",m:P.yama.m}]}},
   cut:"<b>13:55에는 쇼핑을 끝냅니다.</b> 남은 쇼핑은 반납한 뒤에 걸어서 다시 갑니다. 상점은 18시에 닫습니다.",
@@ -818,7 +826,9 @@ const DAYS = [
     {t:"10:00",h:"아쓰타 신궁",p:"사람이 많은 시간. 손 꼭 잡고 줄 서기.",st:"ok",m:"熱田神宮"},
     {t:"11:30",h:"새해 참배 · 오미쿠지",p:"만날 장소를 먼저 정해 두기.",st:"ok",m:"熱田神宮"},
     {t:"12:30",h:"점심 · 미야키시멘",p:"경내 납작 우동. 줄이 길면 수족관에서.",st:"call",m:P.kishimen.m},
-    {t:"14:00",h:"나고야 시내 자유시간",p:"추천은 나고야항 수족관. 1/1도 17시까지, 입장은 16시까지. 피곤하면 호텔.",st:"ok",key:1,m:"名古屋港水族館"},
+    {t:"13:20",h:"지하철로 수족관",p:"40분쯤. 피곤하면 호텔로 가서 쉬기.",drive:1,m:"名古屋港水族館"},
+    {t:"14:00",h:"나고야항 수족관",p:"<b>14:30 돌고래 → 15:30 범고래</b> (3층 스타디움). 늦으면 16:00 돌고래. 입장은 16시까지, 17시에 닫음. 어른 2,030엔, 초등 1,010엔.",st:"ok",m:"名古屋港水族館"},
+    {t:"16:50",h:"시내로 출발",p:"40분쯤.",drive:1,m:"伏見駅 名古屋"},
     {t:"17:45",h:"저녁 · 야바톤",p:"관광호텔점은 1/1 정상 영업.",st:"ok",m:P.kanko.m}]}},
   cut:"<b>1/1은 백화점·PARCO·라시크가 모두 쉽니다.</b> 자유시간은 수족관이나 오스 상점가가 좋습니다.",
   links:[["나고야항 수족관","https://www.nagoyaaqua.jp/"]],
@@ -834,8 +844,8 @@ const DAYS = [
     {t:"12:00",h:"점심 · 장어덮밥",p:"라시크 빈초. 성에서 지하철로 20분쯤이니 11:35에 나오기.",st:"ok",key:1,m:P.bincho.m},
     {t:"13:00",h:"마지막 쇼핑",p:"라시크 19시, PARCO 20시까지. 사람이 많으니 살 것을 먼저 정하기.",st:"ok",m:"ラシック 名古屋 栄"},
     {t:"16:00",h:"호텔에서 짐 찾기",p:"택시 두 대로 나고야역까지.",key:1,m:M_JAL},
-    {t:"16:30",h:"공항으로 이동",p:"늦어도 17:00 출발. 나고야역에서 메이테쓰, 대기 포함 75–100분.",drive:1,m:"名鉄名古屋駅"},
-    {t:"18:00",h:"공항 도착 · 수속",p:"수속 먼저, 저녁은 그다음.",st:"book",m:"中部国際空港 第1ターミナル"},
+    {t:"16:30",h:"공항으로 이동",p:"늦어도 17:00 출발. 나고야역에서 빨간 메이테쓰(名鉄), 대기 포함 75–100분.",drive:1,m:"名鉄名古屋駅"},
+    {t:"18:00",h:"공항 도착 · 수속",p:"수속 먼저, 저녁은 그다음. 선물은 3층 메이힌칸에서 개구리 만주(かえるまんじゅう).",st:"book",m:"中部国際空港 第1ターミナル"},
     {t:"20:00",h:"출국",p:"부산행은 19:55.",st:"book",m:"中部国際空港 第1ターミナル"}]}},
   cut:"<b>16:30 출발을 꼭 지킵니다.</b> 17시를 넘기면 저녁 먹을 시간이 없습니다. 쇼핑이 길어지면 저녁은 도시락으로 바꿉니다.",
   links:[],
@@ -854,6 +864,7 @@ const NAV=[
 ["12.30","다카야마 신메이 주차장","高山市営神明駐車場","岐阜県高山市神明町4-18","0577-32-5388","191 196 348*06"],
  ["12.30","사카구치야","御食事処 坂口屋","岐阜県高山市上三之町90","0577-32-0244",""],
 ["12.30","전망대 셔틀 타는 곳","和田家 展望台行きシャトルバス乗り場","岐阜県大野郡白川村荻町","",""],
+["12.30","콧테우시","飛騨こって牛","岐阜県高山市上三之町82","0577-35-7333",""],
 ["12.30","히다노사토 (B안)","飛騨の里","岐阜県高山市上岡本町1-590","0577-34-4711",""],
 ["12.30","마트 · 바로 하기와라점","バロー萩原店","岐阜県下呂市萩原町花池川原164-1","0576-52-3811","361 716 203*45"],
 ["12.30","마트 예비 · 피아 (게로)","下呂ショッピングセンター ピア","岐阜県下呂市小川1236-1","0576-25-5700",""],
@@ -867,6 +878,53 @@ const NAV=[
 ["나고야","나고야항 수족관","名古屋港水族館","名古屋市港区港町1-3","",""],
 ["나고야","나고야성","名古屋城 正門","名古屋市中区本丸1-1","",""],
 ];
+
+/* 걷는 지도: 좌표는 실제 위치(위도, 경도), 길은 단순하게. 위쪽이 북쪽 */
+const MAPS={
+ shira:{t:"시라카와고 걷는 지도",on:"A",scale:200,
+  river:[[36.2530,136.9022],[36.2552,136.9030],[36.25651,136.90379],[36.2585,136.9049],[36.2608,136.9056],[36.2640,136.9054]],rn:[36.2618,136.9049,"쇼가와 강"],
+  pts:[["P","주차장","せせらぎ公園駐車場",36.25733,136.90271,"08:00 개장"],["1","데아이바시","であい橋",36.25651,136.90379,"긴 흔들다리. 천천히 건너기"],["2","묘젠지","明善寺",36.25581,136.90669,"지붕이 세모난 절. 앞에서 사진"],["3","셔틀 타는 곳","和田家 となり",36.25990,136.90764,"08:50까지. 주차장에서 어른 걸음으로 15분쯤"],["4","전망대","荻町城跡展望台",36.26309,136.90757,"셔틀로만. 눈길이라 걸어 내려오지 않기"]],
+  path:["P","1","2","3"],bus:["3","4"],
+  note:"아침 한 바퀴는 P → 1 → 2 → 3 순서. 돌아올 때는 3에서 1로 바로 갑니다."},
+ taka:{t:"다카야마 옛거리 지도",scale:50,
+  river:[[36.1386,137.2588],[36.1400,137.2592],[36.1416,137.2586],[36.1433,137.2581],[36.1441,137.2578]],rn:[36.1396,137.25893,"미야가와 강"],
+  pts:[["P","신메이 주차장","神明駐車場",36.13961,137.26045,"화장실 있음. 1,000엔권 준비"],["1","사카구치야","坂口屋",36.14192,137.25945,"점심. 주차장에서 5분쯤"],["2","콧테우시","こって牛",36.14220,137.25933,"히다규 초밥. 사카구치야 바로 옆"],["3","빨간 다리","中橋",36.14000,137.25922,"가족사진 찍고 주차장으로"]],
+  path:["P","1","2","3","P"],
+  note:"한 바퀴 700m쯤이라 아이들도 걸을 만합니다. 빨간 다리 건너 다카야마 진야는 12/29–1/3 휴관입니다. 예비 식당 마루아키는 다리를 건너 역 쪽으로 10분쯤입니다."},
+ naka:{t:"호텔과 사카에 지도",scale:300,
+  pts:[["H","JAL 시티 호텔","ホテルJALシティ",35.16882,136.89286,""],["1","후시미역","伏見駅",35.16925,136.89742,"호텔에서 8분쯤"],["2","야마모토야","山本屋本店",35.16820,136.89439,"12/31 저녁. 호텔에서 4분쯤"],["3","야바톤","矢場とん 観光ホテル",35.16885,136.89552,"1/1 저녁. 호텔에서 5분쯤"],["4","렌터카 반납","トヨタレンタカー",35.17213,136.90081,"호텔까지 걸으면 15분 넘음"],["5","라시크","ラシック",35.16748,136.90776,"사카에역에서 바로"],["6","PARCO","名古屋PARCO",35.16364,136.90813,"12/31·1/1 휴관. 1/2에 가기"],["7","미라이 타워","MIRAI TOWER",35.17235,136.90834,"밖에서 사진만 찍어도 좋음"]],
+  path:[],rail:["1","S"],hide:[["S",35.17005,136.90853,"사카에역"]],
+  note:"호텔에서 사카에까지는 1.5km가 넘습니다. 후시미역에서 한 정거장 타는 편이 낫습니다."},
+};
+const SUB={
+ 3:{t:"지하철 순서 · 1월 1일",rows:[["아쓰타 신궁","후시미 → <b>사카에</b>에서 갈아타기 → <b>아쓰타진구니시</b>","伏見 → 栄 → 熱田神宮西"],["수족관","아쓰타진구니시 → <b>가나야마</b>에서 갈아타기 → <b>나고야코</b>(끝 역)","熱田神宮西 → 金山 → 名古屋港"],["저녁","나고야코 → 가나야마 → <b>사카에</b> → <b>후시미</b>","名古屋港 → 金山 → 栄 → 伏見"]],
+  note:"역에서 <b>도니치 에코킷푸(ドニチエコきっぷ)</b>를 사세요. 토·일·공휴일 하루 무제한, 어른 620엔·어린이 310엔입니다. 오늘은 세 번 타니 이득입니다."},
+ 4:{t:"지하철 순서 · 1월 2일",rows:[["나고야성","후시미 → <b>사카에</b>에서 갈아타기 → <b>나고야조</b>","伏見 → 栄 → 名古屋城"],["점심","나고야조 → <b>사카에</b>, 라시크로 바로","名古屋城 → 栄"],["공항","나고야역에서 빨간 <b>메이테쓰(名鉄)</b>. 옆의 긴테쓰(近鉄)와 헷갈리지 않기","名鉄名古屋 → 中部国際空港"]],
+  note:"지하철에서 내리면 성은 정문보다 동문(東門)이 가깝습니다."},
+};
+const DAYMAP={1:["shira","taka"],2:["naka"],3:["naka"],4:["naka"]};
+function mapSvg(m){
+  const all=[...m.pts.map(p=>[p[3],p[4]]),...(m.hide||[]).map(p=>[p[1],p[2]])], la=all.map(p=>p[0]), lo=all.map(p=>p[1]);
+  const k=Math.cos(la[0]*Math.PI/180), W=340, pad=34, a1=Math.max(...la), a0=Math.min(...la), o0=Math.min(...lo), o1=Math.max(...lo);
+  const f=Math.min((W-2*pad)/((o1-o0)*k), 330/(a1-a0)), H=(a1-a0)*f+2*pad+14, ox=(W-(o1-o0)*k*f)/2;
+  const xy=(a,o)=>[+(ox+(o-o0)*k*f).toFixed(1), +(pad+(a1-a)*f).toFixed(1)], at={};
+  m.pts.forEach(p=>at[p[0]]=xy(p[3],p[4])); (m.hide||[]).forEach(p=>at[p[0]]=xy(p[1],p[2]));
+  const ln=(ids,s)=>ids&&ids.length?`<polyline points="${ids.map(i=>at[i].join()).join(" ")}" fill="none" ${s}/>`:"", sc=m.scale/111320*f;
+  return `<svg viewBox="0 0 ${W} ${H.toFixed(0)}" role="img" aria-label="${m.t}" style="display:block;width:100%;height:auto;background:#F3EFE4;border-radius:12px">
+   ${m.river?`<polyline points="${m.river.map(p=>xy(...p).join()).join(" ")}" fill="none" stroke="#BCD6E4" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>`:""}
+   ${m.rn?(([x,y])=>`<text x="${x}" y="${y}" text-anchor="end" font-size="12" fill="#2C5470">${m.rn[2]}</text>`)(xy(m.rn[0],m.rn[1])):""}
+   ${ln(m.path,'stroke="#C14B2D" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"')}${ln(m.bus,'stroke="#2F5B4E" stroke-width="4"')}${ln(m.rail,'stroke="#B88A3B" stroke-width="5"')}
+   ${(m.hide||[]).map(p=>{const[x,y]=at[p[0]];return `<circle cx="${x}" cy="${y}" r="6" fill="#fff" stroke="#B88A3B" stroke-width="3"/><text x="${x-11}" y="${y-9}" text-anchor="end" font-size="13" font-weight="700" fill="#1E3A33">${p[3]}</text>`}).join("")}
+   ${m.pts.map(p=>{const[x,y]=at[p[0]],h=/[PH]/.test(p[0]);return `<circle cx="${x}" cy="${y}" r="12.5" fill="${h?"#1E3A33":"#C14B2D"}" stroke="#FFFCF5" stroke-width="2"/><text x="${x}" y="${y+5}" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">${p[0]}</text>`}).join("")}
+   <g transform="translate(14 ${(H-12).toFixed(0)})"><path d="M0-4V0H${sc.toFixed(1)}V-4" fill="none" stroke="#3C524B" stroke-width="1.5"/><text x="${(sc+6).toFixed(1)}" y="1" font-size="12" fill="#3C524B">${m.scale}m</text></g>
+   <text x="14" y="22" font-size="12" fill="#3C524B">↑ 북쪽</text></svg>`;
+}
+const drawMaps=(i,md)=>{
+  const ms=(DAYMAP[i]||[]).map(k=>MAPS[k]).filter(m=>!m.on||m.on===md), s=SUB[i]; if(!ms.length&&!s) return "";
+  return `<h3 class="eat-h">오늘의 지도</h3><p class="mapnote">인터넷 없이도 보입니다. 위치는 실제와 같고 길은 단순하게 그렸습니다.</p>`+
+  (s?`<div class="card mapc"><b class="mt">${s.t}</b>${s.rows.map(r=>`<div class="sr"><b>${r[0]}</b><div>${r[1]}<small>${r[2]}</small></div></div>`).join("")}<p>${s.note}</p></div>`:"")+
+  ms.map(m=>`<div class="card mapc"><b class="mt">${m.t}</b>${mapSvg(m)}<ol>${m.pts.map(p=>`<li><i class="${/[PH]/.test(p[0])?"h":""}">${p[0]}</i><div><b>${p[1]}</b> <small>${p[2]}</small>${p[5]?`<span>${p[5]}</span>`:""}</div></li>`).join("")}</ol><p>${m.note}</p></div>`).join("");
+};
 
 /* 지도: 길찾기로 바로 열기 */
 const navUrl = q => "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(q);
@@ -902,6 +960,7 @@ function drawDay(i){
    ${isToday?`<div class="nowbox"><div class="k">${c?"지금":"곧 시작"}</div><div class="v">${c?c.h:nx.h}</div>${c?(nx?`<p class="n">다음 ${nx.t} · ${nx.h}</p>`:`<p class="n">오늘 일정은 여기까지입니다.</p>`):`<p class="n">${nx.t} · ${nx.p}</p>`}</div>`:""}
    <div class="cutbox">${d.cut}${d.links.length?`<div class="links">${d.links.map(l=>`<a class="btn" target="_blank" rel="noopener" href="${l[1]}">${l[0]}</a>`).join("")}</div>`:""}</div>
    <ol class="go card">${pl.tl.map((s,k)=>`<li class="${s.drive?"drive ":""}${isToday&&k<cur?"past":""}${isToday&&k===cur?"cur":""}"><div class="gt">${s.t}</div><div><div class="gh">${s.h}${badge(s.st)}</div><div class="gp">${s.p}</div></div>${s.m?`<a class="gm" target="_blank" rel="noopener" href="${navUrl(s.m)}" aria-label="${s.h} 길찾기">길찾기</a>`:""}</li>`).join("")}</ol>
+   ${drawMaps(i,md)}
    <h3 class="eat-h">오늘 먹을 곳</h3>
    <div class="eat">${d.meals.map(([k,ids])=>`<div class="card"><div class="mk">${k}</div>${ids.map((id,n)=>n?`<div class="alt"><div class="jp">안 되면</div>${eatOne(id)}</div>`:eatOne(id)).join("")}</div>`).join("")}</div>
    <div class="note kids"><h4>아이들 미션</h4><p>${d.kids}</p></div>
@@ -934,7 +993,8 @@ const CALLS=[
  ["가시모 숙소 (아리야마)","12/29까지 도착 시각 꼭 알리기: 12/30 16:30, 차 2대",""],
  ["쇼카와 숙소 (춘하추동)","도착 시각 알리기: 12/29 16:00, 차 2대",""],
  ["토요타 중부공항점","두 대 모두 겨울 타이어, 12/31 14:30 반납 시각","0569-38-0100"],
-  ["야바톤 나고야관광호텔점","1/1 저녁 17:45, 6명 자리 예약","052-228-8870"],
+  ["콧테우시","12/30 영업하는지","0577-35-7333"],
+ ["야바톤 나고야관광호텔점","1/1 저녁 17:45, 6명 자리 예약","052-228-8870"],
  ["우나기 오카후지","1/2 12:00, 6명 예약. 되면 빈초 대신 여기로","052-211-3988"],
 ];
 document.getElementById("calls").innerHTML=CALLS.map(([n,w,t])=>`<a class="card" ${t?`href="${telUrl(t)}"`:'href="#stays"'}><div><b>${n}</b><span>${w}</span></div><em>${t?"전화":"숙소 보기"}</em></a>`).join("");

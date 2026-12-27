@@ -170,9 +170,10 @@ DTSTAMP:20261227T000000Z
 DTSTART:20261230T000000Z
 DTEND:20261230T001500Z
 SUMMARY:전망대
-DESCRIPTION:첫 셔틀. 10분 걸림. 내려오는 차는 09:30\, 09:50.\
- nhttps://www.google.com/maps/dir/?api=1&destination=%E8%8D%BB%E7%94%BA%E
- 5%9F%8E%E8%B7%A1%E5%B1%95%E6%9C%9B%E5%8F%B0
+DESCRIPTION:첫 셔틀. 10분 걸림. 내려오는 차는 09:30\, 09:50. 
+ 눈길이니 걸어 내려오지 않기.\nhttps://www.google.com/maps/di
+ r/?api=1&destination=%E8%8D%BB%E7%94%BA%E5%9F%8E%E8%B7%A1%E5%B1%95%E6%9C
+ %9B%E5%8F%B0
 LOCATION:荻町城跡展望台
 END:VEVENT
 BEGIN:VEVENT
@@ -209,10 +210,11 @@ DTSTAMP:20261227T000000Z
 DTSTART:20261230T032000Z
 DTEND:20261230T033500Z
 SUMMARY:다카야마 옛거리
-DESCRIPTION:고양이 만주 하나씩. 1시간 반\, 여유 있게.\nhtt
- ps://www.google.com/maps/dir/?api=1&destination=%E4%B8%89%E7%94%BA%E4%BC
- %9D%E7%B5%B1%E7%9A%84%E5%BB%BA%E9%80%A0%E7%89%A9%E7%BE%A4%E4%BF%9D%E5%AD
- %98%E5%9C%B0%E5%8C%BA%20%E9%AB%98%E5%B1%B1%E5%B8%82
+DESCRIPTION:고양이 만주나 미타라시 당고(간장 맛 떡꼬치)
+  하나씩. 빨간 다리에서 가족사진. 1시간 반.\nhttps://www.
+ google.com/maps/dir/?api=1&destination=%E4%B8%89%E7%94%BA%E4%BC%9D%E7%B5
+ %B1%E7%9A%84%E5%BB%BA%E9%80%A0%E7%89%A9%E7%BE%A4%E4%BF%9D%E5%AD%98%E5%9C
+ %B0%E5%8C%BA%20%E9%AB%98%E5%B1%B1%E5%B8%82
 LOCATION:三町伝統的建造物群保存地区 高山市
 END:VEVENT
 BEGIN:VEVENT
@@ -339,10 +341,12 @@ DTSTAMP:20261227T000000Z
 DTSTART:20261231T050000Z
 DTEND:20261231T051500Z
 SUMMARY:기름 가득 채우기
-DESCRIPTION:영수증 챙기기. 레귤러 만탄 = レギュラー満タ
- ン\nhttps://www.google.com/maps/dir/?api=1&destination=%E3%82%AC%E3%82%
- BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%20%E5%90%8D%E5%
- 8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E5%8C%BA%E9%8C%A6
+DESCRIPTION:먼저 호텔에 들러 짐과 아이들을 내려 주기. 
+ 반납점에서 호텔까지 걸으면 15분이 넘음. 영수증 챙기
+ 기. 레귤러 만탄 = レギュラー満タン\nhttps://www.google.com
+ /maps/dir/?api=1&destination=%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%
+ B9%E3%82%BF%E3%83%B3%E3%83%89%20%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%
+ B8%AD%E5%8C%BA%E9%8C%A6
 LOCATION:ガソリンスタンド 名古屋市中区錦
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -356,10 +360,10 @@ DTSTAMP:20261227T000000Z
 DTSTART:20261231T053000Z
 DTEND:20261231T054500Z
 SUMMARY:렌터카 반납
-DESCRIPTION:토요타 니시키점\, 12/31은 18시까지.\nhttps://www.g
- oogle.com/maps/dir/?api=1&destination=%E3%83%88%E3%83%A8%E3%82%BF%E3%83%
- AC%E3%83%B3%E3%82%BF%E3%82%AB%E3%83%BC%20%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%
- 8C%A6%E5%BA%97
+DESCRIPTION:토요타 니시키점\, 12/31은 18시까지라 늦어도 
+ 괜찮음. 운전한 사람만 가기.\nhttps://www.google.com/maps/dir/
+ ?api=1&destination=%E3%83%88%E3%83%A8%E3%82%BF%E3%83%AC%E3%83%B3%E3%82%B
+ F%E3%82%AB%E3%83%BC%20%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%8C%A6%E5%BA%97
 LOCATION:トヨタレンタカー 名古屋錦店
 END:VEVENT
 BEGIN:VEVENT
@@ -445,20 +449,47 @@ DESCRIPTION:경내 납작 우동. 줄이 길면 수족관에서.\nhttps:/
 LOCATION:宮きしめん 神宮店 熱田神宮
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-01-1400@winter-trip
+UID:2027-01-01-1320@winter-trip
 DTSTAMP:20261227T000000Z
-DTSTART:20270101T050000Z
-DTEND:20270101T051500Z
-SUMMARY:나고야 시내 자유시간
-DESCRIPTION:추천은 나고야항 수족관. 1/1도 17시까지\, 입장
- 은 16시까지. 피곤하면 호텔.\nhttps://www.google.com/maps/dir/?
- api=1&destination=%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B8%AF%E6%B0%B4%E6%97%8F
- %E9%A4%A8
+DTSTART:20270101T042000Z
+DTEND:20270101T043500Z
+SUMMARY:지하철로 수족관
+DESCRIPTION:40분쯤. 피곤하면 호텔로 가서 쉬기.\nhttps://www.
+ google.com/maps/dir/?api=1&destination=%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B8
+ %AF%E6%B0%B4%E6%97%8F%E9%A4%A8
 LOCATION:名古屋港水族館
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:나고야 시내 자유시간
+DESCRIPTION:지하철로 수족관
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-1400@winter-trip
+DTSTAMP:20261227T000000Z
+DTSTART:20270101T050000Z
+DTEND:20270101T051500Z
+SUMMARY:나고야항 수족관
+DESCRIPTION:14:30 돌고래 → 15:30 범고래 (3층 스타디움). 늦
+ 으면 16:00 돌고래. 입장은 16시까지\, 17시에 닫음. 어른 
+ 2\,030엔\, 초등 1\,010엔.\nhttps://www.google.com/maps/dir/?api=1&de
+ stination=%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B8%AF%E6%B0%B4%E6%97%8F%E9%A4%A
+ 8
+LOCATION:名古屋港水族館
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-1650@winter-trip
+DTSTAMP:20261227T000000Z
+DTSTART:20270101T075000Z
+DTEND:20270101T080500Z
+SUMMARY:시내로 출발
+DESCRIPTION:40분쯤.\nhttps://www.google.com/maps/dir/?api=1&destination
+ =%E4%BC%8F%E8%A6%8B%E9%A7%85%20%E5%90%8D%E5%8F%A4%E5%B1%8B
+LOCATION:伏見駅 名古屋
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:시내로 출발
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -557,9 +588,10 @@ DTSTAMP:20261227T000000Z
 DTSTART:20270102T073000Z
 DTEND:20270102T074500Z
 SUMMARY:공항으로 이동
-DESCRIPTION:늦어도 17:00 출발. 나고야역에서 메이테쓰\, 대
- 기 포함 75–100분.\nhttps://www.google.com/maps/dir/?api=1&destinat
- ion=%E5%90%8D%E9%89%84%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%A7%85
+DESCRIPTION:늦어도 17:00 출발. 나고야역에서 빨간 메이테
+ 쓰(名鉄)\, 대기 포함 75–100분.\nhttps://www.google.com/maps/di
+ r/?api=1&destination=%E5%90%8D%E9%89%84%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%A7
+ %85
 LOCATION:名鉄名古屋駅
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -573,9 +605,11 @@ DTSTAMP:20261227T000000Z
 DTSTART:20270102T090000Z
 DTEND:20270102T091500Z
 SUMMARY:공항 도착 · 수속
-DESCRIPTION:수속 먼저\, 저녁은 그다음.\nhttps://www.google.com/
- maps/dir/?api=1&destination=%E4%B8%AD%E9%83%A8%E5%9B%BD%E9%9A%9B%E7%A9%B
- A%E6%B8%AF%20%E7%AC%AC1%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB
+DESCRIPTION:수속 먼저\, 저녁은 그다음. 선물은 3층 메이힌
+ 칸에서 개구리 만주(かえるまんじゅう).\nhttps://www.googl
+ e.com/maps/dir/?api=1&destination=%E4%B8%AD%E9%83%A8%E5%9B%BD%E9%9A%9B%E
+ 7%A9%BA%E6%B8%AF%20%E7%AC%AC1%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%
+ AB
 LOCATION:中部国際空港 第1ターミナル
 END:VEVENT
 BEGIN:VEVENT
