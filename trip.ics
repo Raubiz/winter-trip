@@ -439,11 +439,11 @@ DTSTAMP:20261227T000000Z
 DTSTART:20270102T040000Z
 DTEND:20270102T041500Z
 SUMMARY:마지막 쇼핑
-DESCRIPTION:라시크 19시\, PARCO 20시까지. 포켓몬센터는 정
- 리권이 있어야 입장.\nhttps://www.google.com/maps/dir/?api=1&dest
- ination=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%
- E3%83%BC%E3%83%8A%E3%82%B4%E3%83%A4%20%E5%90%8D%E5%8F%A4%E5%B1%8BPARCO
-LOCATION:ポケモンセンターナゴヤ 名古屋PARCO
+DESCRIPTION:라시크 19시\, PARCO 20시까지. 사람이 많으니 살 
+ 것을 먼저 정하기.\nhttps://www.google.com/maps/dir/?api=1&destina
+ tion=%E3%83%A9%E3%82%B7%E3%83%83%E3%82%AF%20%E5%90%8D%E5%8F%A4%E5%B1%8B%
+ 20%E6%A0%84
+LOCATION:ラシック 名古屋 栄
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-1600@winter-trip
