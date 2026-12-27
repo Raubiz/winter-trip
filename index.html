@@ -312,6 +312,7 @@ details.fold>summary:after{content:"＋";color:var(--muted)}details.fold[open]>s
 .mapc p{margin:10px 0 0;font-size:15px;line-height:1.55;background:var(--gold-soft);border-radius:10px;padding:10px 12px}
 .sr{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.45}.sr>b{color:var(--red);font-size:15px}.sr small{display:block}
 .mapc svg{display:block;width:calc(100% + 16px);margin:0 -8px;height:auto;border-radius:12px;font-family:var(--sans)}.mapc .osm{display:block;font-size:12px;margin-top:5px;text-align:right}.osm a{color:inherit}
+.mapgo{margin:12px 0 0}.mapgo .btn{min-height:46px;font-size:16px}#maps{scroll-margin-top:130px}
 </style>
 </head>
 <body>
@@ -961,7 +962,7 @@ function mapSvg(m){
 }
 const drawMaps=(i,md)=>{
   const ms=(DAYMAP[i]||[]).map(k=>MAPS[k]).filter(m=>!m.on||m.on===md), s=SUB[i]; if(!ms.length&&!s) return "";
-  return `<h3 class="eat-h">오늘의 지도</h3><p class="mapnote">인터넷 없이도 보입니다. 빨간 선이 걷는 길입니다.</p>`+
+  return `<h3 class="eat-h" id="maps">오늘의 지도</h3><p class="mapnote">인터넷 없이도 보입니다. 빨간 선이 걷는 길입니다.</p>`+
   (s?`<div class="card mapc"><b class="mt">${s.t}</b>${s.rows.map(r=>`<div class="sr"><b>${r[0]}</b><div>${r[1]}<small>${r[2]}</small></div></div>`).join("")}<p>${s.note}</p></div>`:"")+
   ms.map(m=>`<div class="card mapc"><b class="mt">${m.t}</b>${mapSvg(m)}<small class="osm">지도 자료 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></small><p>${m.note}</p><ol>${m.pins.map(p=>`<li><i class="${/[PH]/.test(p[0])?"h":""}">${p[0]}</i><div><b>${p[1]}</b> <small>${p[2]}</small>${p[6]?`<span>${p[6]}</span>`:""}</div></li>`).join("")}</ol></div>`).join("");
 };
@@ -999,6 +1000,7 @@ function drawDay(i){
    ${d.plan.B?`<div class="sw" role="group" aria-label="일정 고르기">${["A","B"].map((m,k)=>`<button data-m="${m}" aria-pressed="${m===md}">${SWL[i][k]}</button>`).join("")}</div>`:""}
    ${isToday?`<div class="nowbox"><div class="k">${c?"지금":"곧 시작"}</div><div class="v">${c?c.h:nx.h}</div>${c?(nx?`<p class="n">다음 ${nx.t} · ${nx.h}</p>`:`<p class="n">오늘 일정은 여기까지입니다.</p>`):`<p class="n">${nx.t} · ${nx.p}</p>`}</div>`:""}
    <div class="cutbox">${d.cut}${d.links.length?`<div class="links">${d.links.map(l=>`<a class="btn" target="_blank" rel="noopener" href="${l[1]}">${l[0]}</a>`).join("")}</div>`:""}</div>
+   ${(mp=>mp?`<p class="links mapgo"><button class="btn map" type="button" data-map>지도 보기 ↓</button></p>`:"")(drawMaps(i,md))}
    <ol class="go card">${pl.tl.map((s,k)=>`<li class="${s.drive?"drive ":""}${isToday&&k<cur?"past":""}${isToday&&k===cur?"cur":""}"><div class="gt">${s.t}</div><div><div class="gh">${s.h}${badge(s.st)}</div><div class="gp">${s.p}</div></div>${s.m?`<a class="gm" target="_blank" rel="noopener" href="${navUrl(s.m)}" aria-label="${s.h} 길찾기">길찾기</a>`:""}</li>`).join("")}</ol>
    ${drawMaps(i,md)}
    <h3 class="eat-h">오늘 먹을 곳</h3>
@@ -1016,6 +1018,7 @@ function showDay(i, scroll){
 document.getElementById("dayTabs").addEventListener("click",e=>{const b=e.target.closest(".daytab"); if(b) showDay(+b.dataset.i,true);});
 document.getElementById("days").addEventListener("click",e=>{const b=e.target.closest(".sw button"); if(!b) return;
   pick[pkey(curDay)]=b.dataset.m; try{ localStorage.setItem(PK,JSON.stringify(pick)); }catch(err){} drawDay(curDay); });
+document.getElementById("days").addEventListener("click",e=>{ if(e.target.closest("[data-map]")) document.getElementById("maps").scrollIntoView({behavior:"smooth",block:"start"}); });
 document.getElementById("ov").addEventListener("click",e=>{const a=e.target.closest("[data-goto]"); if(a){e.preventDefault(); showDay(+a.dataset.goto,true);}});
 function todayIdx(){ const jp=jpNow().toISOString().slice(0,10); return DAYS.findIndex(d=>d.iso===jp); }
 const hashDay=(location.hash.match(/^#day([1-5])$/)||[])[1], ti=todayIdx();
@@ -1103,7 +1106,8 @@ const CHECK=[
  {id:"tire",u:1,c:"렌터카",h:"두 대 모두 겨울 타이어(スタッドレス)",p:"4WD만으로는 부족합니다. 받을 때 네 바퀴를 눈으로 확인합니다."},
  {id:"seat",u:1,c:"렌터카",h:"두 아이 좌석",p:"시후네 예약에 주니어시트 1개. 설이네 차도 확인합니다."},
  {id:"docs",c:"서류",h:"여권 · 국제면허증 · 국내면허증 · 예약서",p:"운전하는 사람 모두."},
- {id:"cash",c:"현금",h:"주차·시장용 엔화",p:"시라카와고 주차 2,000엔, 전망대 셔틀 편도 300엔, 다카야마 주차, 아침시장. 1,000엔권과 동전을 넉넉히."},
+ {id:"card",u:1,c:"카드",h:"운전자 이름의 신용카드 실물",p:"렌터카 SUV3은 현금이 안 되고 신용카드로만 냅니다. 여권 이름과 같은 카드로."},
+ {id:"cash",c:"현금",h:"집마다 5만 엔쯤",p:"1,000엔권 10장 이상과 동전. 시라카와고 주차 2,000엔, 전망대 셔틀 편도 어른 300엔·초등 150엔은 현금."},
  {id:"bag",c:"작은 가방",h:"방수 신발 · 장갑 · 여벌 양말 · 물 · 간식",p:"차 안에서 바로 꺼낼 수 있게."},
  {id:"map",c:"휴대폰",h:"오프라인 지도 저장",p:"기후현 산간과 나고야. 산에서는 신호가 약할 수 있습니다."},
  {id:"cook",c:"숙소",h:"소금·식용유·지퍼백·보냉백",p:"두 밤은 숙소에서 저녁을 먹습니다. 마트 봉투도 미리 하나."},

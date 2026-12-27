@@ -1,5 +1,5 @@
 /* 버전은 빌드 때 자동으로 바뀝니다. */
-const V="trip-5610dd023d", FILES=["index.html", "kids.html", "secret.html", "app.js", "trip.ics", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "img/day1.webp", "img/day2.webp", "img/day3.webp", "img/day4.webp", "img/day5.webp", "img/hero.webp"];
+const V="trip-5de432b7d8", FILES=["index.html", "kids.html", "secret.html", "app.js", "trip.ics", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "img/day1.webp", "img/day2.webp", "img/day3.webp", "img/day4.webp", "img/day5.webp", "img/hero.webp"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:"reload"}))))));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith("trip-")&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener("message",e=>{ if(e.data==="go") self.skipWaiting(); });
