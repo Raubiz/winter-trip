@@ -997,7 +997,7 @@ const PK="sihoo-seol-plan-v3"; let pick={};
 try{ pick=JSON.parse(localStorage.getItem(PK)||"{}")||{}; }catch(e){}
 const pkey = i => "d"+i;            
 const mode = i => pick[pkey(i)]==="B"&&DAYS[i].plan.B?"B":"A";
-const SWL = [["A 기본","B 1시간 늦었을 때"],["A 시라카와고 (기본)","B 눈·긴 줄·피곤할 때"]];
+const SWL = [["A 기본","B 1시간 늦었을 때"],["A 시라카와고 (기본)","B 눈·긴 줄·아플 때"],["A 나고야 쇼핑 (기본)","B 다카야마 아침시장"]];
 const min = t => +t.slice(0,2)*60 + +t.slice(3,5);
 const jpNow = () => new Date(Date.now()+9*3600e3);
 let curDay=0;
