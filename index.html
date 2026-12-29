@@ -330,7 +330,8 @@ details.fold>summary:after{content:"＋";color:var(--muted)}details.fold[open]>s
 .miss li.on .ok{background:var(--pine);color:#fff}
 .logc{padding:18px 16px;margin:0 0 18px}.logc h3{font-size:20px;margin:0 0 8px}
 .logc ul{list-style:none;margin:0;padding:0}.logc li{display:grid;grid-template-columns:62px 1fr;gap:10px;padding:7px 0;line-height:1.5}
-.logc li b{font-variant-numeric:tabular-nums;color:var(--pine)}.logc small{display:block;color:var(--muted);font-size:14px}
+.logc li b{font-variant-numeric:tabular-nums;color:var(--pine)}.logc img{grid-column:1/-1;width:100%;height:auto;border-radius:12px;margin:2px 0 4px}
+.logc small{display:block;color:var(--muted);font-size:14px}
 .miss li.done .code,.miss li.done .do{display:none}.miss li.done .ok{border-width:1px;border-color:var(--line);color:var(--muted);font-weight:500}
 </style>
 </head>
@@ -809,9 +810,10 @@ const DAYS = [
     {t:"16:10",h:"숙소 도착",p:"바로 저녁 먹고 일찍 자기.",m:"岐阜県高山市荘川町六厩495"}]}},
   log:[
     ["07:55","부산 출발","예정 시각"],
-    ["09:40쯤","주부국제공항","도착해서 준비"],
-    ["–","렌터카 받고 출발","예약은 10:30, 실제 시각은 미기록"],
-    ["–","오아시스파크 도착","실제 시각은 미기록"],
+    ["–","하늘 위","비행기 창밖으로 본 구름과 바닷가 도시",["flight","coast"]],
+    ["09:40쯤","주부국제공항","도착해서 준비",["airport"]],
+    ["–","렌터카 받고 출발","토요타 해리어 하이브리드. 예약은 10:30, 실제 시각은 미기록",["car"]],
+    ["–","오아시스파크 도착","대관람차와 수족관 앞 주차장. 실제 시각은 미기록",["park"]],
     ["14:10","점심 · 아로와나 가든","10,180엔 (카드 결제 시각)"],
     ["14:40","어린이 라멘 추가","880엔 (카드 결제 시각)"]],
   miss:[
@@ -1060,7 +1062,7 @@ const MK="trip-miss-1229"; let mdone=[]; try{ mdone=JSON.parse(localStorage.getI
 const drawMiss=d=>{ if(!d.miss) return ""; const on=d.miss.findIndex((_,k)=>!mdone[k]);
   return `<div class="card miss"><h3>오늘의 길 미션</h3><p>${on<0?"모두 완료! 푹 쉬세요.":"내비에 맵코드를 차례대로 넣으세요. 별표(*)와 뒤 두 자리까지."}</p><ol>${d.miss.map((m,k)=>`<li class="${mdone[k]?"done":k===on?"on":""}"><span class="no">${mdone[k]?"✓":k+1}</span><div><div class="mt1">${m.n}<small>${typeof mdone[k]==="string"?mdone[k]+" 도착":m.s}</small></div><span class="code"><small>맵코드</small>${m.c}</span><div class="do">${m.d}</div><button class="ok" type="button" data-miss="${k}" aria-pressed="${!!mdone[k]}">${mdone[k]?"완료 취소":"도착했어요"}</button></div></li>`).join("")}</ol></div>`; };
 const drawLog=d=>{ if(!d.log) return ""; const L=d.log.concat((d.miss||[]).flatMap((m,k)=>typeof mdone[k]==="string"?[[mdone[k],m.n+" 도착","이 휴대폰에서 누른 시각"]]:[]));
-  return `<div class="card logc"><h3>오늘 지나온 길</h3><ul>${L.map(x=>`<li><b>${x[0]}</b><span>${x[1]}<small>${x[2]}</small></span></li>`).join("")}</ul></div>`; };
+  return `<div class="card logc"><h3>오늘 지나온 길</h3><ul>${L.map(x=>`<li><b>${x[0]}</b><span>${x[1]}<small>${x[2]}</small></span>${(x[3]||[]).map(p=>`<img src="img/log1229-${p}.webp" alt="${x[1]} 사진" loading="lazy">`).join("")}</li>`).join("")}</ul></div>`; };
 document.getElementById("days").addEventListener("click",e=>{const b=e.target.closest("[data-miss]"); if(!b) return; const k=+b.dataset.miss; mdone[k]=mdone[k]?null:jpNow().toISOString().slice(11,16); try{ localStorage.setItem(MK,JSON.stringify(mdone)); }catch(err){} drawDay(curDay); });
 function drawDay(i){
   const d=DAYS[i], md=mode(i), pl=d.plan[md], now=jpNow(), isToday=now.toISOString().slice(0,10)===d.iso, nm=now.getUTCHours()*60+now.getUTCMinutes();
