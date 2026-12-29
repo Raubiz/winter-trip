@@ -313,6 +313,22 @@ details.fold>summary:after{content:"＋";color:var(--muted)}details.fold[open]>s
 .sr{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.45}.sr>b{color:var(--red);font-size:15px}.sr small{display:block}
 .mapc svg{display:block;width:calc(100% + 16px);margin:0 -8px;height:auto;border-radius:12px;font-family:var(--sans)}.mapc .osm{display:block;font-size:12px;margin-top:5px;text-align:right}.osm a{color:inherit}
 .mapgo{margin:12px 0 0}.mapgo .btn{min-height:46px;font-size:16px}#maps{scroll-margin-top:130px}
+
+/* 오늘의 길 미션 */
+.miss{padding:18px 16px 8px;margin:16px 0 18px}
+.miss h3{font-size:22px;margin:0 0 2px}.miss>p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.miss ol{list-style:none;margin:0;padding:0}
+.miss li{position:relative;display:grid;grid-template-columns:40px 1fr;gap:12px;padding-bottom:20px}
+.miss li:not(:last-child)::before{content:"";position:absolute;left:18px;top:40px;bottom:0;border-left:3px dashed var(--line)}
+.miss .no{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--paper2);color:var(--ink2);font-weight:700;font-size:18px}
+.miss li.on .no{background:var(--red);color:#fff}.miss li.done .no{background:var(--pine);color:#fff}
+.miss .mt1{font-weight:700;font-size:18px;line-height:1.4}.miss .mt1 small{display:block;font-weight:500;font-size:15px;color:var(--muted)}
+.miss .code{display:block;margin:8px 0;padding:10px 12px;border-radius:12px;background:var(--gold-soft);color:var(--ink);font-size:24px;font-weight:700;line-height:1.3;letter-spacing:.01em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.miss .code small{display:block;font-size:13px;font-weight:500;color:var(--ink2);letter-spacing:0}
+.miss .do{font-size:16px;line-height:1.55}
+.miss .ok{margin-top:10px;min-height:48px;width:100%;border-radius:12px;border:2px solid var(--pine);background:var(--card);color:var(--pine);font:700 16px var(--sans)}
+.miss li.on .ok{background:var(--pine);color:#fff}
+.miss li.done .code,.miss li.done .do{display:none}.miss li.done .ok{border-width:1px;border-color:var(--line);color:var(--muted);font-weight:500}
 </style>
 </head>
 <body>
@@ -784,7 +800,11 @@ const DAYS = [
     {t:"14:40",h:"장보기 · 바로 시라토리점",p:"30분. 초밥·반찬·도시락과 내일 아침 빵.",st:"ok",key:1,m:P.shiro.m},
     {t:"15:10",h:"숙소로 출발",p:"45분–1시간.",drive:1,m:"岐阜県高山市荘川町六厩495"},
     {t:"16:10",h:"숙소 도착",p:"바로 저녁 먹고 일찍 자기.",m:"岐阜県高山市荘川町六厩495"}]}},
-  cut:"<b>저녁은 정했습니다.</b> 마트에서 푸짐하게 사서 숙소에서 먹고 쉽니다.<br><b>휴게소는 시간이 남을 때만.</b> 마트에서 16:30이 넘어 나오면 화장실만 들르거나 지나쳐 바로 숙소로 갑니다. 해가 지면 풍경도 안 보이고 길이 얼 수 있습니다.<br><b>휴게소 전에 내리지 않기:</b> 히루가노고원 다음 출구인 쇼카와 IC에서 내립니다.",
+  miss:[
+    {n:"바로 시라토리점",s:"15:45 · 공원에서 1시간쯤",c:"403 462 688*67",d:"<b>시라토리 IC</b>에서 내리기. 푸짐한 저녁, 술, 내일 아침 빵 사기."},
+    {n:"히루가노고원 휴게소 (하행)",s:"16:40 · 마트에서 25분쯤",c:"403 859 135*82",d:"다시 고속도로 <b>도야마 방면</b>으로. 설산 보고 화장실, 15분만. 마트에서 16:30이 넘어 나오면 지나치기."},
+    {n:"쇼카와 숙소",s:"17:30 · 휴게소에서 30분쯤",c:"597 229 072*61",d:"다음 출구 <b>쇼카와 IC</b>에서 내리기. 눈길은 천천히."}],
+  cut:"<b>저녁은 정했습니다.</b> 마트에서 푸짐하게 사서 숙소에서 먹고 쉽니다.<br><b>휴게소는 시간이 남을 때만.</b> 마트에서 16:30이 넘어 나오면 화장실만 들르거나 지나쳐 바로 숙소로 갑니다. 해가 지면 풍경도 안 보이고 길이 얼 수 있습니다.",
   links:[["기후현 도로 상황","https://douro.pref.gifu.lg.jp/"]],
   meals:[["점심",["oasis"]],["놀거리",["oplay","toto"]],["장보기",["shiro","hiruf"]],["저녁",["din1"]],["외식",["muroya","kisami","ouka"]]],
   kids:"마트에서 내일 아침에 먹을 빵 하나씩 고르기. 고드름 찾기.",
@@ -887,6 +907,7 @@ const NAV=[
 ["12.29","오아시스파크 · 고속도로로 갈 때","川島ハイウェイオアシス 川島PA（下り）","岐阜県各務原市川島笠田町1564-1","0586-89-6766","28 442 045*30"],
 ["12.29","오아시스파크 · 일반도로로 갈 때","オアシスパーク 中央駐車場","岐阜県各務原市川島笠田町1564-1","","28 442 204*04"],
 ["12.29","마트 · 바로 시라토리점","バロー 白鳥店","岐阜県郡上市白鳥町白鳥字向島1073","0575-83-0180","403 462 688*67"],
+["12.29","히루가노고원 휴게소 (하행)","ひるがの高原サービスエリア（下り）","岐阜県郡上市高鷲町鷲見3694-340","0575-73-0022","403 859 135*82"],
 ["12.29","쇼카와 숙소","古民家宿 HIDA春夏秋冬","岐阜県高山市荘川町六厩495","","597 229 072*61"],
 ["12.29","무로야 (돈가스·소바)","里山茶屋 むろや","岐阜県高山市荘川町三尾河258","05769-2-2056","597 074 829*02"],
 ["12.29","기사미 (초밥·돈가스)","和食処 きさ味","岐阜県高山市荘川町猿丸105-1","05769-2-3200","597 071 243*75"],
@@ -1021,6 +1042,10 @@ const eatOne = id => { const r=P[id]; return `
   <div class="en">${r.n}${badge(r.st)}</div><div class="jp">${r.jp}</div>
   ${r.h?`<div class="eh">${r.h}</div>`:""}<div class="ew">${r.w}</div>
   ${(r.m||r.tel||r.u)?`<div class="links">${r.m?`<a class="btn map" target="_blank" rel="noopener" href="${navUrl(r.m)}">길찾기</a>`:""}${r.tel?`<a class="btn tel" href="${telUrl(r.tel)}">전화</a>`:""}${r.r?`<a class="btn" target="_blank" rel="noopener" href="${r.r}">예약</a>`:""}${r.u?`<a class="btn" target="_blank" rel="noopener" href="${r.u}">영업 공지</a>`:""}</div>`:""}`; };
+const MK="trip-miss-1229"; let mdone=[]; try{ mdone=JSON.parse(localStorage.getItem(MK)||"[]")||[]; }catch(e){}
+const drawMiss=d=>{ if(!d.miss) return ""; const on=d.miss.findIndex((_,k)=>!mdone[k]);
+  return `<div class="card miss"><h3>오늘의 길 미션</h3><p>${on<0?"모두 완료! 푹 쉬세요.":"내비에 맵코드를 차례대로 넣으세요. 별표(*)와 뒤 두 자리까지."}</p><ol>${d.miss.map((m,k)=>`<li class="${mdone[k]?"done":k===on?"on":""}"><span class="no">${mdone[k]?"✓":k+1}</span><div><div class="mt1">${m.n}<small>${m.s}</small></div><span class="code"><small>맵코드</small>${m.c}</span><div class="do">${m.d}</div><button class="ok" type="button" data-miss="${k}" aria-pressed="${!!mdone[k]}">${mdone[k]?"완료 취소":"도착했어요"}</button></div></li>`).join("")}</ol></div>`; };
+document.getElementById("days").addEventListener("click",e=>{const b=e.target.closest("[data-miss]"); if(!b) return; const k=+b.dataset.miss; mdone[k]=!mdone[k]; try{ localStorage.setItem(MK,JSON.stringify(mdone)); }catch(err){} drawDay(curDay); });
 function drawDay(i){
   const d=DAYS[i], md=mode(i), pl=d.plan[md], now=jpNow(), isToday=now.toISOString().slice(0,10)===d.iso, nm=now.getUTCHours()*60+now.getUTCMinutes();
   let cur=-1; if(isToday) pl.tl.forEach((s,k)=>{ if(min(s.t)<=nm) cur=k; });
@@ -1030,6 +1055,7 @@ function drawDay(i){
    <h2 class="go-h">${d.title}</h2><p class="go-s">${pl.sub}</p>
    ${d.plan.B?`<div class="sw" role="group" aria-label="일정 고르기">${["A","B"].map((m,k)=>`<button data-m="${m}" aria-pressed="${m===md}">${SWL[i][k]}</button>`).join("")}</div>`:""}
    ${isToday?`<div class="nowbox"><div class="k">${c?"지금":"곧 시작"}</div><div class="v">${c?c.h:nx.h}</div>${c?(nx?`<p class="n">다음 ${nx.t} · ${nx.h}</p>`:`<p class="n">오늘 일정은 여기까지입니다.</p>`):`<p class="n">${nx.t} · ${nx.p}</p>`}</div>`:""}
+   ${md==="A"?drawMiss(d):""}
    <div class="cutbox">${d.cut}${d.links.length?`<div class="links">${d.links.map(l=>`<a class="btn" target="_blank" rel="noopener" href="${l[1]}">${l[0]}</a>`).join("")}</div>`:""}</div>
    ${(mp=>mp?`<p class="links mapgo"><button class="btn map" type="button" data-map>지도 보기 ↓</button></p>`:"")(drawMaps(i,md))}
    <ol class="go card">${pl.tl.map((s,k)=>`<li class="${s.drive?"drive ":""}${isToday&&k<cur?"past":""}${isToday&&k===cur?"cur":""}"><div class="gt">${s.t}</div><div><div class="gh">${s.h}${badge(s.st)}</div><div class="gp">${s.p}</div></div>${s.m?`<a class="gm" target="_blank" rel="noopener" href="${navUrl(s.m)}" aria-label="${s.h} 길찾기">길찾기</a>`:""}</li>`).join("")}</ol>
