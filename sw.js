@@ -1,5 +1,5 @@
 /* 버전은 빌드 때 자동으로 바뀝니다. */
-const V="trip-735b904a3c", FILES=["index.html", "kids.html", "secret.html", "app.js", "trip.ics", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "img/day1.webp", "img/day2.webp", "img/day3.webp", "img/day4.webp", "img/day5.webp", "img/hero.webp", "img/receipt-1229-lunch.webp", "img/receipt-1229-ramen.webp", "img/log1229-flight.webp", "img/log1229-coast.webp", "img/log1229-airport.webp", "img/log1229-car.webp", "img/log1229-park.webp"];
+const V="trip-ff8a394b33", FILES=["index.html", "kids.html", "secret.html", "app.js", "trip.ics", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "img/day1.webp", "img/day2.webp", "img/day3.webp", "img/day4.webp", "img/day5.webp", "img/hero.webp", "img/receipt-1229-lunch.webp", "img/receipt-1229-ramen.webp", "img/log1229-flight.webp", "img/log1229-coast.webp", "img/log1229-airport.webp", "img/log1229-car.webp", "img/log1229-park.webp"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:"reload"}))))));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith("trip-")&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener("message",e=>{ if(e.data==="go") self.skipWaiting(); });
