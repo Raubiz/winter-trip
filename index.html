@@ -333,6 +333,14 @@ details.fold>summary:after{content:"＋";color:var(--muted)}details.fold[open]>s
     <p class="offline" data-off="wait"></p>
   </div></section>
 
+  <section id="spend"><div class="wrap">
+    <div class="sec-head"><h2>쓴 돈과 영수증</h2><p>지금까지 <b>10,180엔</b></p></div>
+    <details class="card fold"><summary>12.29 점심 · 아로와나 가든 · 10,180엔</summary><div style="padding:0 16px 16px">
+      <ul style="list-style:none;margin:0 0 14px;padding:0"><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>진한 차슈멘</span><span style="white-space:nowrap">1,240엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>어린이 라멘 2</span><span style="white-space:nowrap">1,760엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>철판 교자 6개</span><span style="white-space:nowrap">460엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>함박스테이크 정식</span><span style="white-space:nowrap">1,290엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>새우튀김 우동</span><span style="white-space:nowrap">1,150엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>미소카츠 덮밥</span><span style="white-space:nowrap">1,190엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>잔멸치 명란 덮밥</span><span style="white-space:nowrap">1,090엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>기린 이치방시보리 맥주 2</span><span style="white-space:nowrap">1,000엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>기린 그린즈프리(무알코올) 2</span><span style="white-space:nowrap">1,000엔</span></li></ul>
+      <img src="img/receipt-1229-lunch.webp" width="640" height="1330" loading="lazy" alt="12월 29일 아로와나 가든 영수증, 합계 10,180엔" style="width:100%;max-width:420px;height:auto;display:block;margin:0 auto;border-radius:8px">
+    </div></details>
+  </div></section>
+
   <section id="overview"><div class="wrap">
     <div class="sec-head"><h2>닷새 한눈에</h2></div>
     <div class="ov" id="ov"></div>
@@ -465,7 +473,7 @@ details.fold>summary:after{content:"＋";color:var(--muted)}details.fold[open]>s
   </section>
 
 
-  <footer><div class="fin">즐거운 여행 되세요</div>2026.12.27 갱신</footer>
+  <footer><div class="fin">즐거운 여행 되세요</div>2026.12.29 갱신</footer>
 </main>
 
 <nav class="bnav" style="grid-template-columns:repeat(4,1fr)" aria-label="빠른 이동">
@@ -756,18 +764,19 @@ const P = { /* 식당·장보기 */
 };
 const M_SHIRA="村営せせらぎ公園駐車場 白川村", M_JAL="ホテルJALシティ名古屋 錦";
 const DAYS = [
- {id:"12.29",iso:"2026-12-29",dow:"화",img:"day1",title:"장보고, 산골 집으로",route:["공항","오아시스파크","바로 시라토리","쇼카와 숙소"],stay:"쇼카와 · HIDA 춘하추동",
+ {id:"12.29",iso:"2026-12-29",dow:"화",img:"day1",title:"장보고, 산골 집으로",route:["공항","오아시스파크","바로 시라토리","히루가노 휴게소","쇼카와 숙소"],stay:"쇼카와 · HIDA 춘하추동",
   cap:"휴게소에서 산 풍경을 바라보는 두 가족",
   plan:{A:{sub:"시라카와고는 내일 아침에. 오늘은 놀고, 장보고, 쉬기",tl:[
     {t:"09:30",h:"주부국제공항 도착",p:"물·간식 사고 화장실.",st:"book"},
     {t:"10:30",h:"렌터카 수령",p:"겨울 타이어 네 바퀴 확인.",st:"book",m:"トヨタレンタカー 中部国際空港店"},
     {t:"11:00",h:"오아시스파크로 출발",p:"1시간쯤. 평지 고속도로.",drive:1,m:"川島ハイウェイオアシス"},
     {t:"12:00",h:"점심 + 놀이터",p:"새벽부터 앉아 있던 아이들이 뛰는 시간. 1시간 15분.",st:"ok",m:"川島ハイウェイオアシス"},
-    {t:"13:15",h:"마트로 출발",p:"1시간쯤.",drive:1,m:P.shiro.m},
-    {t:"14:15",h:"장보기 · 바로 시라토리점",p:"30분. 저녁 도시락·초밥과 내일 아침 빵. 재료는 사지 않기.",st:"ok",key:1,m:P.shiro.m},
-    {t:"15:00",h:"숙소로 출발",p:"45분–1시간. 여기부터 눈길.",drive:1,m:"岐阜県高山市荘川町六厩495"},
-    {t:"16:00",h:"숙소 도착",p:"해 지기 전에 도착. 눈놀이 조금.",m:"岐阜県高山市荘川町六厩495"},
-    {t:"17:30",h:"숙소에서 도시락 저녁",p:"데우기만. 내일 일찍 나가니 20시쯤 자기."}]},
+    {t:"14:45",h:"마트로 출발",p:"1시간쯤. 이보다 늦으면 뒤 시각도 그만큼 밀림.",drive:1,m:P.shiro.m},
+    {t:"15:45",h:"장보기 · 바로 시라토리점",p:"30분. 저녁은 푸짐하게, 술과 안주, 내일 아침 빵까지. 20시까지 영업.",st:"ok",key:1,m:P.shiro.m},
+    {t:"16:15",h:"휴게소로 출발",p:"25분쯤. 시라토리 IC에서 다시 고속도로로. 눈길 조심.",drive:1,m:"ひるがの高原サービスエリア 下り"},
+    {t:"16:40",h:"히루가노고원 휴게소",p:"15분만. 해발 약 870m, 해 질 무렵 설산 풍경과 우유·슈크림. 화장실.",m:"ひるがの高原サービスエリア 下り"},
+    {t:"16:55",h:"숙소로 출발",p:"30분쯤. 어두운 눈길이니 천천히.",drive:1,m:"岐阜県高山市荘川町六厩495"},
+    {t:"17:30",h:"숙소 도착 · 푸짐한 저녁",p:"마트에서 사 온 음식과 술로 쉬면서 놀기. 내일은 일찍 나갑니다.",m:"岐阜県高山市荘川町六厩495"}]},
    B:{sub:"비행기나 렌터카가 1시간쯤 늦었을 때",tl:[
     {t:"12:00",h:"공항에서 출발",p:"물·간식은 차 안에서.",drive:1,m:"川島ハイウェイオアシス"},
     {t:"13:00",h:"오아시스파크 점심",p:"40분. 놀이터는 잠깐만.",st:"ok",m:"川島ハイウェイオアシス"},
@@ -775,7 +784,7 @@ const DAYS = [
     {t:"14:40",h:"장보기 · 바로 시라토리점",p:"30분. 초밥·반찬·도시락과 내일 아침 빵.",st:"ok",key:1,m:P.shiro.m},
     {t:"15:10",h:"숙소로 출발",p:"45분–1시간.",drive:1,m:"岐阜県高山市荘川町六厩495"},
     {t:"16:10",h:"숙소 도착",p:"바로 저녁 먹고 일찍 자기.",m:"岐阜県高山市荘川町六厩495"}]}},
-  cut:"<b>오늘 고를 것 (함께 정해요)</b><br><b>① 마트 도시락 (추천):</b> 초밥·도시락·반찬을 사서 숙소에서 데우기만. 늦어도 14:30에는 공원에서 출발.<br><b>② 외식:</b> 식당 예약부터. 마트를 빼고 공원에서 14:30쯤 출발. 내일 아침거리는 공원에서 사기.<br>밤길이 얼면 ②는 빼기.<br><br><b>오늘은 시라카와고에 가지 않습니다.</b> 11시에 떠나 바로 달려도 도착은 14시 반쯤인데, 주차 줄이 2시간 넘을 수 있고 전망대 셔틀은 15:40, 주차장은 16:30이 마지막입니다.<br><b>15:10에는 마트에서 출발</b>합니다. 2시간 넘게 늦으면 점심은 차에서 먹고 마트만 들릅니다.",
+  cut:"<b>저녁은 정했습니다.</b> 마트에서 푸짐하게 사서 숙소에서 먹고 쉽니다.<br><b>휴게소는 시간이 남을 때만.</b> 마트에서 16:30이 넘어 나오면 화장실만 들르거나 지나쳐 바로 숙소로 갑니다. 해가 지면 풍경도 안 보이고 길이 얼 수 있습니다.<br><b>휴게소 전에 내리지 않기:</b> 히루가노고원 다음 출구인 쇼카와 IC에서 내립니다.",
   links:[["기후현 도로 상황","https://douro.pref.gifu.lg.jp/"]],
   meals:[["점심",["oasis"]],["놀거리",["oplay","toto"]],["장보기",["shiro","hiruf"]],["저녁",["din1"]],["외식",["muroya","kisami","ouka"]]],
   kids:"마트에서 내일 아침에 먹을 빵 하나씩 고르기. 고드름 찾기.",
