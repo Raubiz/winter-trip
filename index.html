@@ -328,6 +328,9 @@ details.fold>summary:after{content:"＋";color:var(--muted)}details.fold[open]>s
 .miss .do{font-size:16px;line-height:1.55}
 .miss .ok{margin-top:10px;min-height:48px;width:100%;border-radius:12px;border:2px solid var(--pine);background:var(--card);color:var(--pine);font:700 16px var(--sans)}
 .miss li.on .ok{background:var(--pine);color:#fff}
+.logc{padding:18px 16px;margin:0 0 18px}.logc h3{font-size:20px;margin:0 0 8px}
+.logc ul{list-style:none;margin:0;padding:0}.logc li{display:grid;grid-template-columns:62px 1fr;gap:10px;padding:7px 0;line-height:1.5}
+.logc li b{font-variant-numeric:tabular-nums;color:var(--pine)}.logc small{display:block;color:var(--muted);font-size:14px}
 .miss li.done .code,.miss li.done .do{display:none}.miss li.done .ok{border-width:1px;border-color:var(--line);color:var(--muted);font-weight:500}
 </style>
 </head>
@@ -350,10 +353,14 @@ details.fold>summary:after{content:"＋";color:var(--muted)}details.fold[open]>s
   </div></section>
 
   <section id="spend"><div class="wrap">
-    <div class="sec-head"><h2>쓴 돈과 영수증</h2><p>지금까지 <b>10,180엔</b></p></div>
+    <div class="sec-head"><h2>쓴 돈과 영수증</h2><p>지금까지 <b>11,060엔</b></p></div>
     <details class="card fold"><summary>12.29 점심 · 아로와나 가든 · 10,180엔</summary><div style="padding:0 16px 16px">
       <ul style="list-style:none;margin:0 0 14px;padding:0"><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>진한 차슈멘</span><span style="white-space:nowrap">1,240엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>어린이 라멘 2</span><span style="white-space:nowrap">1,760엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>철판 교자 6개</span><span style="white-space:nowrap">460엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>함박스테이크 정식</span><span style="white-space:nowrap">1,290엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>새우튀김 우동</span><span style="white-space:nowrap">1,150엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>미소카츠 덮밥</span><span style="white-space:nowrap">1,190엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>잔멸치 명란 덮밥</span><span style="white-space:nowrap">1,090엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>기린 이치방시보리 맥주 2</span><span style="white-space:nowrap">1,000엔</span></li><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>기린 그린즈프리(무알코올) 2</span><span style="white-space:nowrap">1,000엔</span></li></ul>
       <img src="img/receipt-1229-lunch.webp" width="640" height="1330" loading="lazy" alt="12월 29일 아로와나 가든 영수증, 합계 10,180엔" style="width:100%;max-width:420px;height:auto;display:block;margin:0 auto;border-radius:8px">
+    </div></details>
+    <details class="card fold" style="margin-top:12px"><summary>12.29 추가 주문 · 아로와나 가든 · 880엔</summary><div style="padding:0 16px 16px">
+      <ul style="list-style:none;margin:0 0 14px;padding:0"><li style="display:flex;justify-content:space-between;gap:12px;padding:6px 0"><span>어린이 라멘 1</span><span style="white-space:nowrap">880엔</span></li></ul>
+      <img src="img/receipt-1229-ramen.webp" width="640" height="1130" loading="lazy" alt="12월 29일 아로와나 가든 추가 주문 영수증, 합계 880엔" style="width:100%;max-width:420px;height:auto;display:block;margin:0 auto;border-radius:8px">
     </div></details>
   </div></section>
 
@@ -800,6 +807,13 @@ const DAYS = [
     {t:"14:40",h:"장보기 · 바로 시라토리점",p:"30분. 초밥·반찬·도시락과 내일 아침 빵.",st:"ok",key:1,m:P.shiro.m},
     {t:"15:10",h:"숙소로 출발",p:"45분–1시간.",drive:1,m:"岐阜県高山市荘川町六厩495"},
     {t:"16:10",h:"숙소 도착",p:"바로 저녁 먹고 일찍 자기.",m:"岐阜県高山市荘川町六厩495"}]}},
+  log:[
+    ["07:55","부산 출발","예정 시각"],
+    ["09:40쯤","주부국제공항","도착해서 준비"],
+    ["–","렌터카 받고 출발","예약은 10:30, 실제 시각은 미기록"],
+    ["–","오아시스파크 도착","실제 시각은 미기록"],
+    ["14:10","점심 · 아로와나 가든","10,180엔 (카드 결제 시각)"],
+    ["14:40","어린이 라멘 추가","880엔 (카드 결제 시각)"]],
   miss:[
     {n:"바로 시라토리점",s:"15:45 · 공원에서 1시간쯤",c:"403 462 688*67",d:"<b>시라토리 IC</b>에서 내리기. 푸짐한 저녁, 술, 내일 아침 빵 사기."},
     {n:"히루가노고원 휴게소 (하행)",s:"16:40 · 마트에서 25분쯤",c:"403 859 135*82",d:"다시 고속도로 <b>도야마 방면</b>으로. 설산 보고 화장실, 15분만. 마트에서 16:30이 넘어 나오면 지나치기."},
@@ -1044,8 +1058,10 @@ const eatOne = id => { const r=P[id]; return `
   ${(r.m||r.tel||r.u)?`<div class="links">${r.m?`<a class="btn map" target="_blank" rel="noopener" href="${navUrl(r.m)}">길찾기</a>`:""}${r.tel?`<a class="btn tel" href="${telUrl(r.tel)}">전화</a>`:""}${r.r?`<a class="btn" target="_blank" rel="noopener" href="${r.r}">예약</a>`:""}${r.u?`<a class="btn" target="_blank" rel="noopener" href="${r.u}">영업 공지</a>`:""}</div>`:""}`; };
 const MK="trip-miss-1229"; let mdone=[]; try{ mdone=JSON.parse(localStorage.getItem(MK)||"[]")||[]; }catch(e){}
 const drawMiss=d=>{ if(!d.miss) return ""; const on=d.miss.findIndex((_,k)=>!mdone[k]);
-  return `<div class="card miss"><h3>오늘의 길 미션</h3><p>${on<0?"모두 완료! 푹 쉬세요.":"내비에 맵코드를 차례대로 넣으세요. 별표(*)와 뒤 두 자리까지."}</p><ol>${d.miss.map((m,k)=>`<li class="${mdone[k]?"done":k===on?"on":""}"><span class="no">${mdone[k]?"✓":k+1}</span><div><div class="mt1">${m.n}<small>${m.s}</small></div><span class="code"><small>맵코드</small>${m.c}</span><div class="do">${m.d}</div><button class="ok" type="button" data-miss="${k}" aria-pressed="${!!mdone[k]}">${mdone[k]?"완료 취소":"도착했어요"}</button></div></li>`).join("")}</ol></div>`; };
-document.getElementById("days").addEventListener("click",e=>{const b=e.target.closest("[data-miss]"); if(!b) return; const k=+b.dataset.miss; mdone[k]=!mdone[k]; try{ localStorage.setItem(MK,JSON.stringify(mdone)); }catch(err){} drawDay(curDay); });
+  return `<div class="card miss"><h3>오늘의 길 미션</h3><p>${on<0?"모두 완료! 푹 쉬세요.":"내비에 맵코드를 차례대로 넣으세요. 별표(*)와 뒤 두 자리까지."}</p><ol>${d.miss.map((m,k)=>`<li class="${mdone[k]?"done":k===on?"on":""}"><span class="no">${mdone[k]?"✓":k+1}</span><div><div class="mt1">${m.n}<small>${typeof mdone[k]==="string"?mdone[k]+" 도착":m.s}</small></div><span class="code"><small>맵코드</small>${m.c}</span><div class="do">${m.d}</div><button class="ok" type="button" data-miss="${k}" aria-pressed="${!!mdone[k]}">${mdone[k]?"완료 취소":"도착했어요"}</button></div></li>`).join("")}</ol></div>`; };
+const drawLog=d=>{ if(!d.log) return ""; const L=d.log.concat((d.miss||[]).flatMap((m,k)=>typeof mdone[k]==="string"?[[mdone[k],m.n+" 도착","이 휴대폰에서 누른 시각"]]:[]));
+  return `<div class="card logc"><h3>오늘 지나온 길</h3><ul>${L.map(x=>`<li><b>${x[0]}</b><span>${x[1]}<small>${x[2]}</small></span></li>`).join("")}</ul></div>`; };
+document.getElementById("days").addEventListener("click",e=>{const b=e.target.closest("[data-miss]"); if(!b) return; const k=+b.dataset.miss; mdone[k]=mdone[k]?null:jpNow().toISOString().slice(11,16); try{ localStorage.setItem(MK,JSON.stringify(mdone)); }catch(err){} drawDay(curDay); });
 function drawDay(i){
   const d=DAYS[i], md=mode(i), pl=d.plan[md], now=jpNow(), isToday=now.toISOString().slice(0,10)===d.iso, nm=now.getUTCHours()*60+now.getUTCMinutes();
   let cur=-1; if(isToday) pl.tl.forEach((s,k)=>{ if(min(s.t)<=nm) cur=k; });
@@ -1055,7 +1071,7 @@ function drawDay(i){
    <h2 class="go-h">${d.title}</h2><p class="go-s">${pl.sub}</p>
    ${d.plan.B?`<div class="sw" role="group" aria-label="일정 고르기">${["A","B"].map((m,k)=>`<button data-m="${m}" aria-pressed="${m===md}">${SWL[i][k]}</button>`).join("")}</div>`:""}
    ${isToday?`<div class="nowbox"><div class="k">${c?"지금":"곧 시작"}</div><div class="v">${c?c.h:nx.h}</div>${c?(nx?`<p class="n">다음 ${nx.t} · ${nx.h}</p>`:`<p class="n">오늘 일정은 여기까지입니다.</p>`):`<p class="n">${nx.t} · ${nx.p}</p>`}</div>`:""}
-   ${md==="A"?drawMiss(d):""}
+   ${md==="A"?drawMiss(d):""}${drawLog(d)}
    <div class="cutbox">${d.cut}${d.links.length?`<div class="links">${d.links.map(l=>`<a class="btn" target="_blank" rel="noopener" href="${l[1]}">${l[0]}</a>`).join("")}</div>`:""}</div>
    ${(mp=>mp?`<p class="links mapgo"><button class="btn map" type="button" data-map>지도 보기 ↓</button></p>`:"")(drawMaps(i,md))}
    <ol class="go card">${pl.tl.map((s,k)=>`<li class="${s.drive?"drive ":""}${isToday&&k<cur?"past":""}${isToday&&k===cur?"cur":""}"><div class="gt">${s.t}</div><div><div class="gh">${s.h}${badge(s.st)}</div><div class="gp">${s.p}</div></div>${s.m?`<a class="gm" target="_blank" rel="noopener" href="${navUrl(s.m)}" aria-label="${s.h} 길찾기">길찾기</a>`:""}</li>`).join("")}</ol>
