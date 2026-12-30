@@ -828,6 +828,8 @@ const DAYS = [
   kids:"마트에서 내일 아침에 먹을 빵 하나씩 고르기. 고드름 찾기.",
   story:["부산에서 아침 비행기를 타고 바다 옆 공항에 내립니다. 강가 공원에서 한 번 뛰어놀고, 일본 마트에서 저녁거리를 함께 고릅니다.","오늘 묵는 쇼카와는 메밀과 채소를 기르는 고원입니다. 해발 1,000m쯤 되는 산골 집에서 눈 내리는 소리를 들으며 첫 밤을 보냅니다."]},
  {id:"12.30",iso:"2026-12-30",dow:"수",img:"day2",title:"시라카와고와 게로온천",route:["쇼카와","시라카와고","바로 하기와라","게로온천","가시모 숙소"],stay:"가시모 · 고민카 아리야마",
+  log:[
+    ["07:40쯤","쇼카와 숙소의 눈 아침","밤새 눈이 쌓인 마을과 눈사람",["snowman","village"]]],
   cap:"시라카와고 산책길에서 아이들이 손으로 갓쇼지붕을 만드는 장면",
   plan:{A:{sub:"시라카와고는 여유 있게, 숙소 가는 길에 온천",tl:[
     {t:"07:00",h:"시라카와고로 출발",p:"55분쯤. 차 눈 치우기는 06:30부터. 아침은 차 안에서.",drive:1,m:M_SHIRA},
@@ -1091,7 +1093,7 @@ let MK="",mdone=[]; const loadMiss=(d,md)=>{ MK="trip-miss-"+d.id.replace(".",""
 const drawMiss=(d,md)=>{ if(!d.miss) return ""; loadMiss(d,md); const ms=md==="B"&&d.missB||d.miss, on=ms.findIndex((_,k)=>!mdone[k]);
   return `<div class="card miss"><h3>오늘의 길 미션</h3><p>${on<0?"모두 완료! 푹 쉬세요.":"내비에 맵코드를 차례대로 넣으세요. 별표(*)와 뒤 두 자리까지."}</p><ol>${ms.map((m,k)=>`<li class="${mdone[k]?"done":k===on?"on":""}"><span class="no">${mdone[k]?"✓":k+1}</span><div><div class="mt1">${m.n}<small>${typeof mdone[k]==="string"?mdone[k]+" 도착":m.s}</small></div><span class="code"><small>맵코드</small>${m.c}</span><div class="do">${m.d}</div><button class="ok" type="button" data-miss="${k}" aria-pressed="${!!mdone[k]}">${mdone[k]?"완료 취소":"도착했어요"}</button></div></li>`).join("")}</ol></div>`; };
 const drawLog=d=>{ if(!d.log) return ""; const L=d.log.concat((d.miss||[]).flatMap((m,k)=>typeof mdone[k]==="string"?[[mdone[k],m.n+" 도착","이 휴대폰에서 누른 시각"]]:[]));
-  return `<div class="card logc"><h3>오늘 지나온 길</h3><ul>${L.map(x=>`<li><b>${x[0]}</b><span>${x[1]}<small>${x[2]}</small></span>${(x[3]||[]).map(p=>`<img src="img/log1229-${p}.webp" alt="${x[1]} 사진" loading="lazy">`).join("")}</li>`).join("")}</ul></div>`; };
+  return `<div class="card logc"><h3>오늘 지나온 길</h3><ul>${L.map(x=>`<li><b>${x[0]}</b><span>${x[1]}<small>${x[2]}</small></span>${(x[3]||[]).map(p=>`<img src="img/log${d.id.replace(".","")}-${p}.webp" alt="${x[1]} 사진" loading="lazy">`).join("")}</li>`).join("")}</ul></div>`; };
 document.getElementById("days").addEventListener("click",e=>{const b=e.target.closest("[data-miss]"); if(!b) return; const k=+b.dataset.miss; mdone[k]=mdone[k]?null:jpNow().toISOString().slice(11,16); try{ localStorage.setItem(MK,JSON.stringify(mdone)); }catch(err){} drawDay(curDay); });
 function drawDay(i){
   const d=DAYS[i], md=mode(i), pl=d.plan[md], now=jpNow(), isToday=now.toISOString().slice(0,10)===d.iso, nm=now.getUTCHours()*60+now.getUTCMinutes();
