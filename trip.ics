@@ -125,10 +125,10 @@ DTSTAMP:20261229T133000Z
 DTSTART:20261229T220000Z
 DTEND:20261229T221500Z
 SUMMARY:시라카와고로 출발
-DESCRIPTION:55분쯤. 차 눈 치우기는 06:30부터. 아침은 차 
- 안에서.\nhttps://www.google.com/maps/dir/?api=1&destination=%E6%9D%9
- 1%E5%96%B6%E3%81%9B%E3%81%9B%E3%82%89%E3%81%8E%E5%85%AC%E5%9C%92%E9%A7%
- 90%E8%BB%8A%E5%A0%B4%20%E7%99%BD%E5%B7%9D%E6%9D%91
+DESCRIPTION:55분쯤. 차 눈 치우기는 06:30부터. 아침은 차 안
+ 에서.\nhttps://www.google.com/maps/dir/?api=1&destination=%E6%9D%91%E5
+ %96%B6%E3%81%9B%E3%81%9B%E3%82%89%E3%81%8E%E5%85%AC%E5%9C%92%E9%A7%90%E8
+ %BB%8A%E5%A0%B4%20%E7%99%BD%E5%B7%9D%E6%9D%91
 LOCATION:村営せせらぎ公園駐車場 白川村
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -142,10 +142,10 @@ DTSTAMP:20261229T133000Z
 DTSTART:20261229T230000Z
 DTEND:20261229T231500Z
 SUMMARY:시라카와고 첫 입차
-DESCRIPTION:08시 개장\, 2\,000엔. 조용한 마을부터 한 바퀴.
- \nhttps://www.google.com/maps/dir/?api=1&destination=%E6%9D%91%E5%96%B6
- %E3%81%9B%E3%81%9B%E3%82%89%E3%81%8E%E5%85%AC%E5%9C%92%E9%A7%90%E8%BB%8
- A%E5%A0%B4%20%E7%99%BD%E5%B7%9D%E6%9D%91
+DESCRIPTION:08시 개장\, 2\,000엔. 조용한 마을부터 한 바퀴.\
+ nhttps://www.google.com/maps/dir/?api=1&destination=%E6%9D%91%E5%96%B6%E
+ 3%81%9B%E3%81%9B%E3%82%89%E3%81%8E%E5%85%AC%E5%9C%92%E9%A7%90%E8%BB%8A%E
+ 5%A0%B4%20%E7%99%BD%E5%B7%9D%E6%9D%91
 LOCATION:村営せせらぎ公園駐車場 白川村
 END:VEVENT
 BEGIN:VEVENT
@@ -155,8 +155,8 @@ DTSTART:20261229T235000Z
 DTEND:20261230T000500Z
 SUMMARY:전망대 셔틀 줄 서기
 DESCRIPTION:와다가(和田家) 옆. 편도 300엔\, 현금. 일반 차
- 는 못 올라감.\nhttps://www.google.com/maps/dir/?api=1&destination=
- %E5%92%8C%E7%94%B0%E5%AE%B6%20%E7%99%BD%E5%B7%9D%E6%9D%91
+ 는 못 올라감.\nhttps://www.google.com/maps/dir/?api=1&destination=%
+ E5%92%8C%E7%94%B0%E5%AE%B6%20%E7%99%BD%E5%B7%9D%E6%9D%91
 LOCATION:和田家 白川村
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -170,10 +170,10 @@ DTSTAMP:20261229T133000Z
 DTSTART:20261230T000000Z
 DTEND:20261230T001500Z
 SUMMARY:전망대
-DESCRIPTION:첫 셔틀. 10분 걸림. 내려오는 차는 09:30\, 09:50.
-  눈길이니 걸어 내려오지 않기.\nhttps://www.google.com/maps/
- dir/?api=1&destination=%E8%8D%BB%E7%94%BA%E5%9F%8E%E8%B7%A1%E5%B1%95%E6
- %9C%9B%E5%8F%B0
+DESCRIPTION:첫 셔틀. 10분 걸림. 내려오는 차는 09:30\, 09:50. 
+ 눈길이니 걸어 내려오지 않기.\nhttps://www.google.com/maps/di
+ r/?api=1&destination=%E8%8D%BB%E7%94%BA%E5%9F%8E%E8%B7%A1%E5%B1%95%E6%9C
+ %9B%E5%8F%B0
 LOCATION:荻町城跡展望台
 END:VEVENT
 BEGIN:VEVENT
@@ -190,10 +190,10 @@ DTSTAMP:20261229T133000Z
 DTSTART:20261230T020000Z
 DTEND:20261230T021500Z
 SUMMARY:점심 · 시라카와고
-DESCRIPTION:문 여는 시간에 들어가기. 하쿠스이엔이 쉬면
-  마을 안에서 고르기.\nhttps://www.google.com/maps/dir/?api=1&de
- stination=%E7%99%BD%E6%B0%B4%E5%9C%92%20%E7%99%BD%E5%B7%9D%E9%83%B7%20%
- E8%8D%BB%E7%94%BA354
+DESCRIPTION:문 여는 시간에 들어가기. 하쿠스이엔이 쉬면 
+ 마을 안에서 고르기.\nhttps://www.google.com/maps/dir/?api=1&dest
+ ination=%E7%99%BD%E6%B0%B4%E5%9C%92%20%E7%99%BD%E5%B7%9D%E9%83%B7%20%E8%
+ 8D%BB%E7%94%BA354
 LOCATION:白水園 白川郷 荻町354
 END:VEVENT
 BEGIN:VEVENT
@@ -265,10 +265,10 @@ DTSTAMP:20261230T055000Z
 DTSTART:20261230T103500Z
 DTEND:20261230T105000Z
 SUMMARY:숙소 도착
-DESCRIPTION:입구가 비탈길. 차가 낮으면 올라가지 말고 
- 아래 공터에 주차. 직원이 시설을 안내해 줌.\nhttps://ww
- w.google.com/maps/dir/?api=1&destination=%E5%B2%90%E9%98%9C%E7%9C%8C%E4
- %B8%AD%E6%B4%A5%E5%B7%9D%E5%B8%82%E5%8A%A0%E5%AD%90%E6%AF%8D5596
+DESCRIPTION:입구가 비탈길. 차가 낮으면 올라가지 말고 아
+ 래 공터에 주차. 직원이 시설을 안내해 줌.\nhttps://www.go
+ ogle.com/maps/dir/?api=1&destination=%E5%B2%90%E9%98%9C%E7%9C%8C%E4%B8%A
+ D%E6%B4%A5%E5%B7%9D%E5%B8%82%E5%8A%A0%E5%AD%90%E6%AF%8D5596
 LOCATION:岐阜県中津川市加子母5596
 END:VEVENT
 BEGIN:VEVENT
@@ -387,9 +387,9 @@ DTSTART:20261231T054000Z
 DTEND:20261231T055500Z
 SUMMARY:호텔에 짐과 가족 내리기
 DESCRIPTION:체크인하고 쉬기. 반납점에서 호텔까지 걸으
- 면 15분이 넘어 운전한 사람만 반납하러 가기.\nhttps://w
- ww.google.com/maps/dir/?api=1&destination=%E3%83%9B%E3%83%86%E3%83%ABJA
- L%E3%82%B7%E3%83%86%E3%82%A3%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%8C%A6
+ 면 15분이 넘어 운전한 사람만 반납하러 가기.\nhttps://ww
+ w.google.com/maps/dir/?api=1&destination=%E3%83%9B%E3%83%86%E3%83%ABJAL%
+ E3%82%B7%E3%83%86%E3%82%A3%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%8C%A6
 LOCATION:ホテルJALシティ名古屋 錦
 END:VEVENT
 BEGIN:VEVENT
@@ -405,7 +405,8 @@ DESCRIPTION:코스모 셀프 후시미도리\, 24시간. 맵코드 4 288
  E3%82%B3%E3%82%B9%E3%83%A2%E7%9F%B3%E6%B2%B9%20%E3%82%BB%E3%83%AB%E3%83%
  95%E4%BC%8F%E8%A6%8B%E9%80%9A%E3%82%8A%20%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%
  B8%82%E4%B8%AD%E5%8C%BA%E6%A0%841-24-21
-LOCATION:コスモ石油 セルフ伏見通り 名古屋市中区栄1-24-21
+LOCATION:コスモ石油 セルフ伏見通り 名古屋市中区栄1-24-
+ 21
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -419,9 +420,9 @@ DTSTART:20261231T064500Z
 DTEND:20261231T070000Z
 SUMMARY:렌터카 반납
 DESCRIPTION:16시까지. 토요타 니시키점\, 늦을 것 같으면 
- 미리 전화 052-204-0900.\nhttps://www.google.com/maps/dir/?api=1&des
- tination=%E3%83%88%E3%83%A8%E3%82%BF%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%A
- B%E3%83%BC%20%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%8C%A6%E5%BA%97
+ 미리 전화 052-204-0900.\nhttps://www.google.com/maps/dir/?api=1&dest
+ ination=%E3%83%88%E3%83%A8%E3%82%BF%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%AB%
+ E3%83%BC%20%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%8C%A6%E5%BA%97
 LOCATION:トヨタレンタカー 名古屋錦店
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -436,11 +437,11 @@ DTSTART:20261231T080000Z
 DTEND:20261231T081500Z
 SUMMARY:저녁 · 야마짱 니시키나카점
 DESCRIPTION:호텔에서 걸어서 20분쯤\, 16:35에 나서기. 닭날
- 개 이자카야. 12/31은 17시에 열고\, 6명 예약 전화 052-955
- -3112. 다른 후보는 아래 ‘오늘 먹을 곳’에.\nhttps://www
- .google.com/maps/dir/?api=1&destination=%E4%B8%96%E7%95%8C%E3%81%AE%E5%
- B1%B1%E3%81%A1%E3%82%83%E3%82%93%20%E9%8C%A6%E4%B8%AD%E5%BA%97%20%E5%90
- %8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E5%8C%BA%E9%8C%A63-9-16
+ 개 이자카야. 12/31은 17시에 열고\, 6명 예약 전화 052-955-
+ 3112. 다른 후보는 아래 ‘오늘 먹을 곳’에.\nhttps://www.g
+ oogle.com/maps/dir/?api=1&destination=%E4%B8%96%E7%95%8C%E3%81%AE%E5%B1%
+ B1%E3%81%A1%E3%82%83%E3%82%93%20%E9%8C%A6%E4%B8%AD%E5%BA%97%20%E5%90%8D%
+ E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E5%8C%BA%E9%8C%A63-9-16
 LOCATION:世界の山ちゃん 錦中店 名古屋市中区錦3-9-16
 END:VEVENT
 BEGIN:VEVENT
@@ -449,9 +450,9 @@ DTSTAMP:20270101T000000Z
 DTSTART:20270101T000000Z
 DTEND:20270101T001500Z
 SUMMARY:아침 식사
-DESCRIPTION:호텔 2층. 마지막 입장 09:30\, 10:00에 닫음.\nhttps:/
- /www.google.com/maps/dir/?api=1&destination=%E3%83%9B%E3%83%86%E3%83%ABJAL
- %E3%82%B7%E3%83%86%E3%82%A3%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%8C%A6
+DESCRIPTION:호텔 2층. 마지막 입장 09:30\, 10:00에 닫음.\nhttps
+ ://www.google.com/maps/dir/?api=1&destination=%E3%83%9B%E3%83%86%E3%83%A
+ BJAL%E3%82%B7%E3%83%86%E3%82%A3%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%8C%A6
 LOCATION:ホテルJALシティ名古屋 錦
 END:VEVENT
 BEGIN:VEVENT
@@ -460,10 +461,11 @@ DTSTAMP:20270101T000000Z
 DTSTART:20270101T005000Z
 DTEND:20270101T010500Z
 SUMMARY:우버 밴 부르기
-DESCRIPTION:여섯 명이 타는지 정원부터 확인. 안 되면 택시 
- 두 대. 목적지는 신궁이 아니라 熱田神宮西駅. 두 대면 2
- 번 출구 앞에서 만나기.\nhttps://www.google.com/maps/dir/?api=1&de
- stination=%E7%86%B1%E7%94%B0%E7%A5%9E%E5%AE%AE%E8%A5%BF%E9%A7%85
+DESCRIPTION:여섯 명이 타는지 정원부터 확인. 안 되면 택
+ 시 두 대. 목적지는 신궁이 아니라 熱田神宮西駅. 두 
+ 대면 2번 출구 앞에서 만나기.\nhttps://www.google.com/maps/dir
+ /?api=1&destination=%E7%86%B1%E7%94%B0%E7%A5%9E%E5%AE%AE%E8%A5%BF%E9%A7%
+ 85
 LOCATION:熱田神宮西駅
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -604,26 +606,38 @@ DESCRIPTION:밥 먹고 바로. 시각은 어림. 나야바시점(名古
 LOCATION:MEGAドン・キホーテUNY 納屋橋店
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-02-0620@winter-trip
+DTSTAMP:20270101T151000Z
+DTSTART:20270101T212000Z
+DTEND:20270101T213000Z
+SUMMARY:시후 깨우기 · 옷 갈아입기
+DESCRIPTION:아빠는 먼저 일어나 씻기. 옷과 가방은 전날 
+ 밤 꺼내 두기.\nhttps://www.google.com/maps/dir/?api=1&destination=%
+ E3%83%9B%E3%83%86%E3%83%ABJAL%E3%82%B7%E3%83%86%E3%82%A3%E5%90%8D%E5%8F%
+ A4%E5%B1%8B%20%E9%8C%A6
+LOCATION:ホテルJALシティ名古屋 錦
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-02-0630@winter-trip
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270101T151000Z
 DTSTART:20270101T213000Z
 DTEND:20270101T214500Z
 SUMMARY:아빠·시후 먼저 아침
-DESCRIPTION:간단히. 평소 6:30 시작\, 새해 시간은 전날 확인.
-  7시 시작이면 7:00–7:15에 먹고 7:20 출발.\nhttps://www.google.
- com/maps/dir/?api=1&destination=%E3%83%9B%E3%83%86%E3%83%ABJAL%E3%82%B7%E3
- %83%86%E3%82%A3%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%8C%A6
+DESCRIPTION:6:30 시작(확인됨). 짐을 다 들고 내려가 06:50에 
+ 일어나기. 화장실도 여기서.\nhttps://www.google.com/maps/dir/?
+ api=1&destination=%E3%83%9B%E3%83%86%E3%83%ABJAL%E3%82%B7%E3%83%86%E3%82
+ %A3%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%8C%A6
 LOCATION:ホテルJALシティ名古屋 錦
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-0710@winter-trip
-DTSTAMP:20270101T000000Z
-DTSTART:20270101T221000Z
-DTEND:20270101T222500Z
+DTSTAMP:20270101T151000Z
+DTSTART:20270101T220000Z
+DTEND:20270101T221000Z
 SUMMARY:아빠·시후 우버로 출발
-DESCRIPTION:목적지 矢場町駅 4番出口.\nhttps://www.google.com/maps
- /dir/?api=1&destination=%E7%9F%A2%E5%A0%B4%E7%94%BA%E9%A7%85%204%E7%95%AA%
- E5%87%BA%E5%8F%A3
+DESCRIPTION:목적지 矢場町駅 4番出口.\nhttps://www.google.com/ma
+ ps/dir/?api=1&destination=%E7%9F%A2%E5%A0%B4%E7%94%BA%E9%A7%85%204%E7%95
+ %AA%E5%87%BA%E5%8F%A3
 LOCATION:矢場町駅 4番出口
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -633,14 +647,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-0725@winter-trip
-DTSTAMP:20270101T000000Z
-DTSTART:20270101T222500Z
-DTEND:20270101T224000Z
+DTSTAMP:20270101T151000Z
+DTSTART:20270101T221000Z
+DTEND:20270101T222500Z
 SUMMARY:PARCO 동관 지하 1층 줄
-DESCRIPTION:야바초역과 바로 이어진 입구. 한 사람에 한 장
- 이라 시후도 처음부터 함께 서기.\nhttps://www.google.com/maps/
- dir/?api=1&destination=%E5%90%8D%E5%8F%A4%E5%B1%8BPARCO%20%E6%9D%B1%E9%A4%
- A8
+DESCRIPTION:야바초역과 바로 이어진 입구. 한 사람에 한 
+ 장이라 시후도 처음부터 함께 서기.\nhttps://www.google.com/
+ maps/dir/?api=1&destination=%E5%90%8D%E5%8F%A4%E5%B1%8BPARCO%20%E6%9D%B1
+ %E9%A4%A8
 LOCATION:名古屋PARCO 東館
 END:VEVENT
 BEGIN:VEVENT
@@ -651,8 +665,8 @@ DTEND:20270101T231500Z
 SUMMARY:정리권 받기 (08:45까지)
 DESCRIPTION:표에 적힌 시각에 따라 움직임이 달라집니다. 
  맨 위 노란 상자를 보세요. 08:45 뒤에는 7층 연결통로에
- 서 남은 표.\nhttps://www.google.com/maps/dir/?api=1&destination=%E5%90
- %8D%E5%8F%A4%E5%B1%8BPARCO%20%E6%9D%B1%E9%A4%A8
+ 서 남은 표.\nhttps://www.google.com/maps/dir/?api=1&destination=%E5%
+ 90%8D%E5%8F%A4%E5%B1%8BPARCO%20%E6%9D%B1%E9%A4%A8
 LOCATION:名古屋PARCO 東館
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -661,14 +675,27 @@ DESCRIPTION:정리권 받기 (08:45까지)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-02-0815@winter-trip
+DTSTAMP:20270101T151000Z
+DTSTART:20270101T231500Z
+DTEND:20270101T233000Z
+SUMMARY:근처 카페에서 기다리기
+DESCRIPTION:집합 시각과 장소를 먼저 묻기. Yaba Coffee(걸어
+ 서 3–5분\, 평소 7:30부터). 1/2 영업은 미확인. 9시 표면 
+ 08:40쯤 모일 수 있으니 짧게\, 10시 뒤 표면 호텔에서 쉬
+ 기.\nhttps://www.google.com/maps/dir/?api=1&destination=Yaba%20Coffee%2
+ 0Sakae
+LOCATION:Yaba Coffee Sakae
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-02-0900@winter-trip
 DTSTAMP:20270101T000000Z
 DTSTART:20270102T000000Z
 DTEND:20270102T001500Z
 SUMMARY:포켓몬센터 (09:40까지)
-DESCRIPTION:PARCO 동관 2층. 살 것은 미리 정하기.\nhttps://www.go
- ogle.com/maps/dir/?api=1&destination=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%
- E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8A%E3%82%B4%E3%83%A4
+DESCRIPTION:PARCO 동관 2층. 살 것은 미리 정하기.\nhttps://www.
+ google.com/maps/dir/?api=1&destination=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83
+ %B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8A%E3%82%B4%E3%83%A4
 LOCATION:ポケモンセンターナゴヤ
 END:VEVENT
 BEGIN:VEVENT
@@ -678,8 +705,8 @@ DTSTART:20270102T003000Z
 DTEND:20270102T004500Z
 SUMMARY:나머지 가족 체크아웃
 DESCRIPTION:11시까지. 짐은 호텔에 맡기고(확인됨) 택시로 
- 나고야성 동문으로.\nhttps://www.google.com/maps/dir/?api=1&destina
- tion=%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%9F%8E%20%E6%9D%B1%E9%96%80
+ 나고야성 동문으로.\nhttps://www.google.com/maps/dir/?api=1&desti
+ nation=%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%9F%8E%20%E6%9D%B1%E9%96%80
 LOCATION:名古屋城 東門
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -712,10 +739,10 @@ DTSTAMP:20270101T000000Z
 DTSTART:20270102T013000Z
 DTEND:20270102T014500Z
 SUMMARY:새해 공연 · 혼마루 궁전
-DESCRIPTION:궁전 안뜰에서 10:45까지 새해 축하 공연(비 오면
-  취소). 팽이와 수리검 놀이. 천수각 안은 못 들어감.\nhtt
- ps://www.google.com/maps/dir/?api=1&destination=%E5%90%8D%E5%8F%A4%E5%B1%8
- B%E5%9F%8E%20%E6%9C%AC%E4%B8%B8%E5%BE%A1%E6%AE%BF
+DESCRIPTION:궁전 안뜰에서 10:45까지 새해 축하 공연(비 오
+ 면 취소). 팽이와 수리검 놀이. 천수각 안은 못 들어감.
+ \nhttps://www.google.com/maps/dir/?api=1&destination=%E5%90%8D%E5%8F%A4%
+ E5%B1%8B%E5%9F%8E%20%E6%9C%AC%E4%B8%B8%E5%BE%A1%E6%AE%BF
 LOCATION:名古屋城 本丸御殿
 END:VEVENT
 BEGIN:VEVENT
@@ -724,10 +751,10 @@ DTSTAMP:20270101T000000Z
 DTSTART:20270102T030000Z
 DTEND:20270102T031500Z
 SUMMARY:점심 · 긴샤치 골목
-DESCRIPTION:정문 앞 긴샤치요코초(金シャチ横丁). 장어\, 닭
- 고기덮밥\, 된장 우동.\nhttps://www.google.com/maps/dir/?api=1&dest
- ination=%E9%87%91%E3%82%B7%E3%83%A3%E3%83%81%E6%A8%AA%E4%B8%81%20%E7%BE%A9
- %E7%9B%B4%E3%82%BE%E3%83%BC%E3%83%B3
+DESCRIPTION:정문 앞 긴샤치요코초(金シャチ横丁). 장어\, 
+ 닭고기덮밥\, 된장 우동.\nhttps://www.google.com/maps/dir/?api=1
+ &destination=%E9%87%91%E3%82%B7%E3%83%A3%E3%83%81%E6%A8%AA%E4%B8%81%20%E
+ 7%BE%A9%E7%9B%B4%E3%82%BE%E3%83%BC%E3%83%B3
 LOCATION:金シャチ横丁 義直ゾーン
 END:VEVENT
 BEGIN:VEVENT
@@ -737,8 +764,8 @@ DTSTART:20270102T043000Z
 DTEND:20270102T044500Z
 SUMMARY:사카에 쇼핑
 DESCRIPTION:라시크 9–19시\, PARCO 9–20시. 14:50에는 호텔로 
- 출발.\nhttps://www.google.com/maps/dir/?api=1&destination=%E3%83%A9%E3%8
- 2%B7%E3%83%83%E3%82%AF%20%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E6%A0%84
+ 출발.\nhttps://www.google.com/maps/dir/?api=1&destination=%E3%83%A9%E3
+ %82%B7%E3%83%83%E3%82%AF%20%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E6%A0%84
 LOCATION:ラシック 名古屋 栄
 END:VEVENT
 BEGIN:VEVENT
@@ -747,9 +774,9 @@ DTSTAMP:20270101T000000Z
 DTSTART:20270102T055000Z
 DTEND:20270102T060500Z
 SUMMARY:호텔로
-DESCRIPTION:사카에 → 후시미 한 정거장.\nhttps://www.google.com/
- maps/dir/?api=1&destination=%E3%83%9B%E3%83%86%E3%83%ABJAL%E3%82%B7%E3%83%
- 86%E3%82%A3%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%8C%A6
+DESCRIPTION:사카에 → 후시미 한 정거장.\nhttps://www.google.co
+ m/maps/dir/?api=1&destination=%E3%83%9B%E3%83%86%E3%83%ABJAL%E3%82%B7%E3
+ %83%86%E3%82%A3%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%8C%A6
 LOCATION:ホテルJALシティ名古屋 錦
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -763,9 +790,9 @@ DTSTAMP:20270101T000000Z
 DTSTART:20270102T061500Z
 DTEND:20270102T063000Z
 SUMMARY:짐 찾기 · 화장실
-DESCRIPTION:15:35에는 정류장으로.\nhttps://www.google.com/maps/dir/?
- api=1&destination=%E3%83%9B%E3%83%86%E3%83%ABJAL%E3%82%B7%E3%83%86%E3%82%A
- 3%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%8C%A6
+DESCRIPTION:15:35에는 정류장으로.\nhttps://www.google.com/maps/dir
+ /?api=1&destination=%E3%83%9B%E3%83%86%E3%83%ABJAL%E3%82%B7%E3%83%86%E3%
+ 82%A3%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%8C%A6
 LOCATION:ホテルJALシティ名古屋 錦
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -799,9 +826,10 @@ DTSTART:20270102T080000Z
 DTEND:20270102T081500Z
 SUMMARY:공항 도착 · 수속
 DESCRIPTION:수속 먼저\, 저녁은 그다음. 선물은 3층 메이힌
- 칸에서 개구리 만주(かえるまんじゅう).\nhttps://www.google.
- com/maps/dir/?api=1&destination=%E4%B8%AD%E9%83%A8%E5%9B%BD%E9%9A%9B%E7%A9
- %BA%E6%B8%AF%20%E7%AC%AC1%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB
+ 칸에서 개구리 만주(かえるまんじゅう).\nhttps://www.googl
+ e.com/maps/dir/?api=1&destination=%E4%B8%AD%E9%83%A8%E5%9B%BD%E9%9A%9B%E
+ 7%A9%BA%E6%B8%AF%20%E7%AC%AC1%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%
+ AB
 LOCATION:中部国際空港 第1ターミナル
 END:VEVENT
 BEGIN:VEVENT
@@ -810,9 +838,9 @@ DTSTAMP:20270101T000000Z
 DTSTART:20270102T105500Z
 DTEND:20270102T111000Z
 SUMMARY:출국 · 부산행
-DESCRIPTION:https://www.google.com/maps/dir/?api=1&destination=%E4%B8%AD%E9
- %83%A8%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF%20%E7%AC%AC1%E3%82%BF%E3%83%BC%
- E3%83%9F%E3%83%8A%E3%83%AB
+DESCRIPTION:https://www.google.com/maps/dir/?api=1&destination=%E4%B8%AD%
+ E9%83%A8%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF%20%E7%AC%AC1%E3%82%BF%E3%83
+ %BC%E3%83%9F%E3%83%8A%E3%83%AB
 LOCATION:中部国際空港 第1ターミナル
 END:VEVENT
 END:VCALENDAR
