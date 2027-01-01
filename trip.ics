@@ -580,14 +580,29 @@ LOCATION:矢場とん 名古屋観光ホテル店
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-2000@winter-trip
-DTSTAMP:20270101T071000Z
+DTSTAMP:20270101T072000Z
 DTSTART:20270101T110000Z
 DTEND:20270101T111500Z
-SUMMARY:호텔 · 짐 싸고 일찍 자기
-DESCRIPTION:큰 짐을 다 싸 두고 21시에 불 끄기.\nhttps://www.g
- oogle.com/maps/dir/?api=1&destination=%E3%83%9B%E3%83%86%E3%83%ABJAL%E3%
- 82%B7%E3%83%86%E3%82%A3%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%8C%A6
+SUMMARY:아이들은 호텔로
+DESCRIPTION:어른 한 명이 같이 가서 씻기고 짐 싸기. 21시
+ 에 불 끄기.\nhttps://www.google.com/maps/dir/?api=1&destination=%E3%
+ 83%9B%E3%83%86%E3%83%ABJAL%E3%82%B7%E3%83%86%E3%82%A3%E5%90%8D%E5%8F%A4%
+ E5%B1%8B%20%E9%8C%A6
 LOCATION:ホテルJALシティ名古屋 錦
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-2010@winter-trip
+DTSTAMP:20270101T072000Z
+DTSTART:20270101T111000Z
+DTEND:20270101T112500Z
+SUMMARY:나머지 어른은 돈키호테
+DESCRIPTION:나야바시점. 야바톤에서 걸어서 6분쯤\, 호텔
+ 에서도 가까움. 평소 10–24시\, 새해 시간은 가기 전에 
+ 확인 0570-094-611. 면세는 여권. 21:30쯤 돌아오기.\nhttps://w
+ ww.google.com/maps/dir/?api=1&destination=MEGA%E3%83%89%E3%83%B3%E3%83%B
+ B%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86UNY%20%E7%B4%8D%E5%B1%8B%E6%A9%8B%E
+ 5%BA%97
+LOCATION:MEGAドン・キホーテUNY 納屋橋店
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-0630@winter-trip
