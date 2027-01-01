@@ -689,19 +689,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-1010@winter-trip
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270101T105000Z
 DTSTART:20270102T011000Z
 DTEND:20270102T012500Z
-SUMMARY:나고야성 동문에서 만나기
-DESCRIPTION:아빠·시후는 야바초 → 나고야조(名古屋城)\, 
- 갈아타기 없음. 어른 1\,000엔\, 중학생까지 무료. 달마 인
- 형은 선착순.\nhttps://www.google.com/maps/dir/?api=1&destination=%E5%
- 90%8D%E5%8F%A4%E5%B1%8B%E5%9F%8E%20%E6%9D%B1%E9%96%80
+SUMMARY:나고야성 · 둘은 바로 합류
+DESCRIPTION:나머지 가족이 먼저 동문으로. 아빠·시후는 
+ 포켓몬센터가 끝나는 대로 호텔에 들르지 않고 바로 
+ 성으로. 야바초 → 나고야조(名古屋城)\, 갈아타기 없
+ 음. 어른 1\,000엔\, 중학생까지 무료. 달마 인형은 선착
+ 순.\nhttps://www.google.com/maps/dir/?api=1&destination=%E5%90%8D%E5%8F
+ %A4%E5%B1%8B%E5%9F%8E%20%E6%9D%B1%E9%96%80
 LOCATION:名古屋城 東門
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:나고야성 동문에서 만나기
+DESCRIPTION:나고야성 · 둘은 바로 합류
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -773,15 +775,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-1557@winter-trip
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270101T105000Z
 DTSTART:20270102T065700Z
 DTEND:20270102T071200Z
 SUMMARY:공항 리무진 버스
-DESCRIPTION:나고야관광호텔 길 건너\, 니시키도리 공원 쪽 
- 정류장 NE4. 어른 2\,000엔·아이 1\,000엔\, 모두 10\,000엔. 새
- 해에 다니는지 전날 호텔에 확인. 안 다니면 나고야역에
- 서 메이테쓰.\nhttps://www.google.com/maps/dir/?api=1&destination=%E5%
- 90%8D%E5%8F%A4%E5%B1%8B%E8%A6%B3%E5%85%89%E3%83%9B%E3%83%86%E3%83%AB
+DESCRIPTION:1터미널 16:55 도착 예정. 나고야관광호텔 길 건
+ 너\, 니시키도리 공원 쪽 정류장 NE4. 어른 2\,000엔·아이
+  1\,000엔\, 모두 10\,000엔. 새해에 다니는지 전날 호텔에 
+ 확인. 안 다니면 나고야역에서 메이테쓰.\nhttps://www.goog
+ le.com/maps/dir/?api=1&destination=%E5%90%8D%E5%8F%A4%E5%B1%8B%E8%A6%B3%
+ E5%85%89%E3%83%9B%E3%83%86%E3%83%AB
 LOCATION:名古屋観光ホテル
 BEGIN:VALARM
 ACTION:DISPLAY
